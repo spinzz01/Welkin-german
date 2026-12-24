@@ -632,6 +632,7 @@
           const activeVariant = p.variants[selectedIdx] || p.variants[0];
           const waText = `Hello ${BRAND_NAME}, please share details and availability for ${p.name} — ${activeVariant.spec} (S. No. ${activeVariant.sno}).`;
           const diagram = p.profileShape && PROFILE_SVGS[p.profileShape];
+          const cardImg = (activeVariant && activeVariant.image) || p.image;
 
           return `
             <article class="product-card">
@@ -639,7 +640,7 @@
                 ${
                   diagram
                     ? `<svg class="profile-diagram-sm" viewBox="0 0 112 80" aria-hidden="true">${diagram}</svg>`
-                    : `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" />`
+                    : `<img src="${esc(cardImg)}" alt="${esc(p.name)}" loading="lazy" />`
                 }
                 <span class="sno-badge">${getSnoRange(p.variants)}</span>
                 <span class="page-badge">P. ${esc(p.page)}</span>
@@ -779,6 +780,8 @@
     if (!p || !qvModal || !qvContent) return;
     lastFocusBeforeModal = document.activeElement;
     const diagram = p.profileShape && PROFILE_SVGS[p.profileShape];
+    const qvIdx = selectedVariantByProduct.get(p.id) || 0;
+    const qvImg = (p.variants[qvIdx] && p.variants[qvIdx].image) || p.image;
     const waText = `Hello ${BRAND_NAME}, please share complete details and availability for ${p.name} (${getSnoRange(p.variants)}).`;
 
     qvContent.innerHTML = `
@@ -787,7 +790,7 @@
           ${
             diagram
               ? `<svg class="profile-diagram" viewBox="0 0 112 80" aria-hidden="true">${diagram}</svg>`
-              : `<img src="${esc(p.image)}" alt="${esc(p.name)}" />`
+              : `<img src="${esc(qvImg)}" alt="${esc(p.name)}" />`
           }
         </div>
         <div class="qv-info">

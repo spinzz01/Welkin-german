@@ -62,7 +62,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "01",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/s-corner.jpg",
     summary: "Swing-out S-shaped corner storage tray system designed for easy reach inside blind kitchen cabinets.",
     variants: [{ sno: "1", spec: "Standard" }]
   },
@@ -72,7 +72,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "01",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/s-corner-dark-grey.jpg",
     summary: "Dark grey finish S-shaped swing-out corner unit matching contemporary anthracite cabinetry.",
     variants: [{ sno: "2", spec: "Dark Grey" }]
   },
@@ -82,12 +82,12 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "01",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/universal-magic-corner.jpg",
     summary: "Multi-basket articulated corner pull-out bringing deep blind-corner storage smoothly forward.",
     variants: [
-      { sno: "4", spec: "Wooden" },
-      { sno: "5", spec: "Dark Grey" },
-      { sno: "6", spec: "Glass" }
+      { sno: "4", spec: "Wooden", image: "assets/products/universal-magic-corner.jpg" },
+      { sno: "5", spec: "Dark Grey", image: "assets/products/universal-magic-corner-dark-grey.jpg" },
+      { sno: "6", spec: "Glass", image: "assets/products/universal-magic-corner-glass.jpg" }
     ]
   },
   {
@@ -96,7 +96,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "01",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/wooden-carousel.jpg",
     summary: "Two-tier revolving corner carousel with wooden-base trays for effortless jar and utensil access.",
     variants: [
       { sno: "7", spec: "800 mm" },
@@ -109,7 +109,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "01",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/dish-rack.jpg",
     summary: "Overhead cabinet dish drying rack with separate plate, cup, and utensil tiers.",
     variants: [
       { sno: "9", spec: "600 mm" },
@@ -127,7 +127,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "02",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/wooden-pantry-chrome.jpg",
     summary: "Tall 12-basket chrome-rail pantry unit with wooden base trays and door-mounted storage.",
     variants: [
       { sno: "14", spec: "12 × 450 mm" },
@@ -140,7 +140,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "02",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/wooden-pantry-dark-grey.jpg",
     summary: "Tall 12-basket pantry unit finished in refined dark grey for modern modular kitchens.",
     variants: [
       { sno: "16", spec: "12 × 450 mm" },
@@ -153,7 +153,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "02",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/satin-pantry.jpg",
     summary: "Solid-side satin steel 12-basket tall pantry system built for heavy dry grocery loads.",
     variants: [
       { sno: "18", spec: "12 × 450 mm" },
@@ -166,7 +166,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "03",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/glass-pantry-bidding.jpg",
     summary: "Full-height glass-side pantry unit with protective beading rails for clear shelf visibility.",
     variants: [
       { sno: "20", spec: "12 × 450 mm" },
@@ -179,7 +179,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "03",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/glass-tall-unit-side-mount.jpg",
     summary: "Slim side-mounted pull-out glass tall unit ideal for narrow modular kitchen niches.",
     variants: [
       { sno: "22", spec: "200 mm" },
@@ -192,7 +192,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "03",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/glass-tall-unit.jpg",
     summary: "Six-tier glass-sided tall larder pull-out engineered for deep vertical kitchen cabinets.",
     variants: [{ sno: "24", spec: "400 mm" }]
   },
@@ -202,7 +202,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "04",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/glass-tall-unit-rotating.jpg",
     summary: "Rotating tall glass larder unit giving quick 360-degree access to jars, bottles, and packets.",
     variants: [{ sno: "25", spec: "400 mm" }]
   },
@@ -214,7 +214,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Kitchen Accessories",
     page: "04",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/box-drawer-dark-grey-square.jpg",
     summary: "Square-rail double-wall metal drawer box finished in modern dark grey for smooth soft-close storage.",
     variants: [
       { sno: "26", spec: "500 × 4\"" },
@@ -228,7 +228,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Kitchen Accessories",
     page: "04",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/box-drawer-white-square.jpg",
     summary: "Clean white square-rail metal drawer system tailored for bright, minimalist kitchen layouts.",
     variants: [
       { sno: "29", spec: "500 × 4\"" },
@@ -242,7 +242,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Kitchen Accessories",
     page: "04",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/slim-box-dark-grey.jpg",
     summary: "Ultra-slim side-wall metal drawer system maximizing internal storage width across four heights.",
     variants: [
       { sno: "32", spec: "350 / 400 / 450 / 500 × 4\"" },
@@ -259,7 +259,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "05",
-    image: "assets/hero-kitchen.jpg",
+    image: "assets/products/pvc-rolling-shutter.jpg",
     summary: "Vertical tambour appliance-garage shutter with sturdy metal body for 450 mm & 600 mm cabinets.",
     variants: [
       { sno: "36", spec: "Silver (450 / 600 mm)" },
@@ -273,7 +273,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "05",
-    image: "assets/hero-kitchen.jpg",
+    image: "assets/products/real-aluminium-rolling-shutter.jpg",
     summary: "Premium anodized aluminium slatted rolling shutter for streamlined overhead appliance enclosures.",
     variants: [{ sno: "39", spec: "Anodized (450 / 600 mm)" }]
   },
@@ -283,7 +283,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "05",
-    image: "assets/hero-kitchen.jpg",
+    image: "assets/products/glass-rolling-shutter.jpg",
     summary: "Contemporary glass-slat rolling shutter designed for 600 mm appliance cabinets.",
     variants: [
       { sno: "40", spec: "Black" },
@@ -297,7 +297,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Kitchen Accessories",
     page: "05",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/pvc-cutlery-tray.jpg",
     summary: "Molded multi-compartment drawer organizer tray keeping spoons, forks, and knives neatly sorted.",
     variants: [
       { sno: "43", spec: "450 mm" },
@@ -316,7 +316,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "06",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/satin-bpo-2-shelf.jpg",
     summary: "Two-tier satin steel bottle pull-out for oils, sauces, and tall spice bottles near the hob.",
     variants: [
       { sno: "49", spec: "150 mm" },
@@ -331,7 +331,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "06",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/satin-bpo-3-shelf.jpg",
     summary: "Three-tier satin bottle pull-out maximizing vertical base-cabinet storage for jars and bottles.",
     variants: [{ sno: "53", spec: "300 mm" }]
   },
@@ -341,7 +341,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "06",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/wooden-bpo-chrome.jpg",
     summary: "Side-mounted bottle pull-out pairing wooden base shelves with chrome guard rails.",
     variants: [
       { sno: "54", spec: "200 mm" },
@@ -355,7 +355,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "06",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/wooden-bpo-dark-grey.jpg",
     summary: "Side-mounted dark grey bottle pull-out complementing matte anthracite kitchen interiors.",
     variants: [
       { sno: "57", spec: "200 mm" },
@@ -369,7 +369,7 @@ window.WELKIN_PRODUCTS = [
     category: "pantry",
     section: "Kitchen Accessories",
     page: "06",
-    image: "assets/corner-pantry.jpg",
+    image: "assets/products/glass-bpo-side-mounted.jpg",
     summary: "Streamlined side-mounted glass-panel bottle pull-out combining clean styling with easy cleaning.",
     variants: [
       { sno: "60", spec: "200 mm" },
@@ -385,7 +385,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "07",
-    image: "assets/hero-kitchen.jpg",
+    image: "assets/products/pull-down-glass.jpg",
     summary: "Overhead cabinet elevator rack with glass-rail shelves lowering high items smoothly to eye level.",
     variants: [
       { sno: "63", spec: "600 mm" },
@@ -398,7 +398,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "07",
-    image: "assets/hero-kitchen.jpg",
+    image: "assets/products/pull-down-wire.jpg",
     summary: "Two-tier wire pull-down basket making tall upper wall cabinets comfortable to reach.",
     variants: [
       { sno: "65", spec: "600 mm" },
@@ -411,7 +411,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "07",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/wicker-basket.jpg",
     summary: "Breathable woven wooden-frame basket ideal for storing potatoes, onions, and fresh produce.",
     variants: [
       { sno: "67", spec: "450 mm" },
@@ -424,7 +424,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "07",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/anti-skid-mat-roll.jpg",
     summary: "Protective non-slip drawer liner roll preventing utensils, jars, and dishes from shifting.",
     variants: [{ sno: "69", spec: "500 mm × 20 mtr" }]
   },
@@ -434,7 +434,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Kitchen Accessories",
     page: "07",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/new-sliding-system.jpg",
     summary: "Heavy-duty wardrobe sliding door roller fitting kit built for smooth shutter movement.",
     variants: [{ sno: "70", spec: "Standard" }]
   },
@@ -446,7 +446,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Kitchen Accessories",
     page: "08",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/new-sliding-system-reversible.jpg",
     summary: "Reversible sliding door hardware set offering flexible installation for dual-panel shutters.",
     variants: [{ sno: "71", spec: "Standard" }]
   },
@@ -456,7 +456,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Kitchen Accessories",
     page: "08",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/sliding-track.jpg",
     summary: "Precision extruded aluminium track rail designed for smooth wardrobe sliding door travel.",
     variants: [
       { sno: "72", spec: "8 Feet" },
@@ -469,7 +469,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Kitchen Accessories",
     page: "08",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/2d-hinge.jpg",
     summary: "Concealed soft-close 2-way adjustable cabinet hinge for everyday modular shutters.",
     variants: [{ sno: "74", spec: "Standard" }]
   },
@@ -479,7 +479,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Kitchen Accessories",
     page: "08",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/3d-hinge.jpg",
     summary: "Concealed 3-way adjustable soft-close hinge enabling crisp door gap and depth alignment.",
     variants: [{ sno: "75", spec: "Standard" }]
   },
@@ -489,7 +489,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Kitchen Accessories",
     page: "08",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/3d-ss-hinge.jpg",
     summary: "Stainless steel 3D adjustable concealed hinge suited for humid sink zones and coastal homes.",
     variants: [{ sno: "76", spec: "Stainless Steel" }]
   },
@@ -499,7 +499,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Kitchen Accessories",
     page: "08",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/135-deg-pie-hinge.jpg",
     summary: "Wide-angle 135-degree pie hinge built for bi-fold corner kitchen cabinet shutters.",
     variants: [{ sno: "77", spec: "135°" }]
   },
@@ -511,7 +511,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Kitchen Accessories",
     page: "09",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/165-deg-corner-hinge.jpg",
     summary: "Extra-wide 165-degree corner hinge allowing unobstructed opening on blind-corner cabinets.",
     variants: [{ sno: "78", spec: "165° Normal" }]
   },
@@ -521,7 +521,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Kitchen Accessories",
     page: "09",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/gas-shocker.jpg",
     summary: "Hydraulic gas lift stay for smooth upward-opening overhead kitchen cabinet doors.",
     variants: [{ sno: "79", spec: "5 KG / 10 KG / 15 KG / 20 KG" }]
   },
@@ -531,7 +531,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Kitchen Accessories",
     page: "09",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/gas-shocker-soft-close.jpg",
     summary: "Soft-closing pneumatic gas lift stay preventing overhead flap doors from slamming.",
     variants: [{ sno: "80", spec: "5 KG / 10 KG" }]
   },
@@ -541,7 +541,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Kitchen Accessories",
     page: "09",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/bifold.jpg",
     summary: "Compact folding lift-up hardware keeping two-panel overhead doors smoothly suspended.",
     variants: [
       { sno: "81", spec: "7–8 KG (Standard)" },
@@ -554,7 +554,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Kitchen Accessories",
     page: "09",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/wooden-cutlery-adjustable.jpg",
     summary: "Expandable natural-wood cutlery tray adapting cleanly across multiple drawer widths.",
     variants: [
       { sno: "83", spec: "450–600 mm" },
@@ -569,7 +569,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "10",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/skirting-silver.jpg",
     summary: "Brushed silver modular kitchen plinth skirting strip sealing under-cabinet gaps cleanly.",
     variants: [
       { sno: "85", spec: "100 mm" },
@@ -582,7 +582,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "10",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/skirting-black.jpg",
     summary: "Matte black toe-kick skirting profile matching dark kitchen bases and plinth legs.",
     variants: [
       { sno: "87", spec: "100 mm" },
@@ -595,7 +595,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "10",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/skirting-flexible-connector-silver.jpg",
     summary: "Flexible corner joiner linking silver kitchen skirting strips seamlessly around angles.",
     variants: [
       { sno: "89", spec: "100 mm" },
@@ -608,7 +608,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "10",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/skirting-flexible-connector-black.jpg",
     summary: "Flexible black corner joiner designed for clean turns on dark plinth skirting runs.",
     variants: [
       { sno: "91", spec: "100 mm" },
@@ -621,7 +621,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "10",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/bed-fitting.jpg",
     summary: "Heavy-duty steel lift mechanism turning storage bed boxes into effortless daily access.",
     variants: [
       { sno: "93", spec: "3 mm · 1 mtr (100 / 120 KG)" },
@@ -635,7 +635,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "10",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/abs-cup-fitment.jpg",
     summary: "Durable ABS drawer insert rail designed to hold cups and saucers upright without rattling.",
     variants: [{ sno: "96", spec: "Standard" }]
   },
@@ -647,7 +647,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "11",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/abs-plate-fitment.jpg",
     summary: "Structured ABS drawer divider engineered for orderly vertical plate storage.",
     variants: [{ sno: "97", spec: "Standard" }]
   },
@@ -657,7 +657,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "11",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/dish-plate-holder.jpg",
     summary: "Adjustable stacked dish holder keeping everyday dinner plates secure inside deep drawers.",
     variants: [{ sno: "98", spec: "Standard" }]
   },
@@ -667,7 +667,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "11",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/premium-plate-rack.jpg",
     summary: "High-capacity coated plate organizer insert tailored for heavy ceramic and steel plates.",
     variants: [{ sno: "99", spec: "Standard" }]
   },
@@ -677,7 +677,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "11",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/rubber-coated-wire-cup-fitment.jpg",
     summary: "Cushioned rubber-coated wire rack protecting delicate cups and mugs inside drawers.",
     variants: [{ sno: "100", spec: "Standard" }]
   },
@@ -687,7 +687,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "11",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/rubber-coated-wire-plate-fitment.jpg",
     summary: "Anti-scratch wire plate insert reducing noise and movement when drawers slide shut.",
     variants: [{ sno: "101", spec: "Standard" }]
   },
@@ -697,7 +697,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "11",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/rubber-coated-wire-thali-fitment.jpg",
     summary: "Tall-slot rubber-coated rack built specifically for wide Indian thalis and dinner plates.",
     variants: [{ sno: "102", spec: "Standard" }]
   },
@@ -709,7 +709,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "12",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/door-seal-heavy.jpg",
     summary: "Bottom door draft and dust seal strip in heavy-duty 3.5 ft length.",
     variants: [{ sno: "103", spec: "3.5 Ft Heavy" }]
   },
@@ -719,7 +719,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "12",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/pvc-leg-imported.jpg",
     summary: "Height-adjustable heavy-duty PVC modular cabinet plinth leg for steady floor leveling.",
     variants: [{ sno: "104", spec: "Heavy" }]
   },
@@ -729,7 +729,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Kitchen Accessories",
     page: "12",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/wooden-undermount-channel.jpg",
     summary: "Concealed under-mount runner built for smooth-glide wooden kitchen drawers.",
     variants: [
       { sno: "105", spec: "12\"" },
@@ -745,7 +745,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Kitchen Accessories",
     page: "12",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/sheet-basket-undermount.jpg",
     summary: "Heavy-duty concealed under-mount channel crafted for sheet-metal kitchen baskets.",
     variants: [{ sno: "110", spec: "20\"" }]
   },
@@ -755,7 +755,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Kitchen Accessories",
     page: "12",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/wire-basket-undermount.jpg",
     summary: "Precision under-mount slide tailored for smooth steel wire drawer baskets.",
     variants: [{ sno: "111", spec: "20\"" }]
   },
@@ -765,7 +765,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "12",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/push-catcher-pvc.jpg",
     summary: "Push-to-open PVC tip-on latch enabling clean handleless shutter operation.",
     variants: [{ sno: "112", spec: "Standard" }]
   },
@@ -777,7 +777,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "13",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/push-catcher-ss-big.jpg",
     summary: "Large stainless steel push-to-open magnetic catcher for heavy handleless doors.",
     variants: [{ sno: "113", spec: "Standard" }]
   },
@@ -787,7 +787,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "13",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/box-hanging-bracket.jpg",
     summary: "Concealed wall-unit suspension bracket set with mounting plate for modular cabinets.",
     variants: [{ sno: "114", spec: "Standard" }]
   },
@@ -797,7 +797,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "13",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/minifix.jpg",
     summary: "Cam-lock knockdown furniture connector kit for rigid, invisible modular carcass joinery.",
     variants: [{ sno: "115", spec: "Standard" }]
   },
@@ -807,7 +807,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "13",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/dowel.jpg",
     summary: "Fluted hardwood alignment dowels for precise cabinet and wardrobe board assembly.",
     variants: [{ sno: "116", spec: "8 × 40 mm" }]
   },
@@ -817,7 +817,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "13",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/acrylic-shelf-pin.jpg",
     summary: "Discreet clear acrylic shelf support pegs suited for glass and wooden interior shelves.",
     variants: [{ sno: "117", spec: "Standard" }]
   },
@@ -827,7 +827,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "13",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/l-button.jpg",
     summary: "Compact metal L-shaped shelf support bracket with cushioned top pad.",
     variants: [{ sno: "118", spec: "Standard" }]
   },
@@ -839,7 +839,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "14",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/jointer.jpg",
     summary: "Interlocking barrel-and-screw cabinet connector bolts for flush side-by-side unit assembly.",
     variants: [
       { sno: "119", spec: "22 mm" },
@@ -854,7 +854,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "14",
-    image: "assets/hero-kitchen.jpg",
+    image: "assets/products/autolid-waste-bin.jpg",
     summary: "Door-mounted stainless steel under-sink bin whose lid opens automatically with the shutter.",
     variants: [
       { sno: "123", spec: "8 LTR" },
@@ -867,7 +867,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "14",
-    image: "assets/hero-kitchen.jpg",
+    image: "assets/products/sliding-waste-bin.jpg",
     summary: "Dual-compartment under-sink pull-out dustbin separating dry and wet waste cleanly.",
     variants: [{ sno: "125", spec: "22 LTR" }]
   },
@@ -877,7 +877,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "14",
-    image: "assets/hero-kitchen.jpg",
+    image: "assets/products/sliding-waste-bin-soft-close.jpg",
     summary: "High-capacity soft-closing pull-out kitchen waste bin for larger family kitchens.",
     variants: [{ sno: "126", spec: "40 LTR" }]
   },
@@ -887,7 +887,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "14",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/door-straightener.jpg",
     summary: "Tension rod door straightener keeping tall wardrobe shutters flat and warp-free.",
     variants: [{ sno: "127", spec: "Standard" }]
   },
@@ -899,7 +899,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "15",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/decoration-shelf.jpg",
     summary: "Soft-lined divided wardrobe organizer tray for watches, jewelry, belts, and daily accessories.",
     variants: [
       { sno: "128", spec: "600 mm" },
@@ -912,7 +912,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "15",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/rattan-basket.jpg",
     summary: "Breathable woven rattan-style pull-out wardrobe basket for folded garments and linens.",
     variants: [
       { sno: "130", spec: "600 mm" },
@@ -925,7 +925,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "15",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/trouser-rack.jpg",
     summary: "Full-extension pull-out wardrobe trouser organizer keeping formal wear crease-free.",
     variants: [
       { sno: "132", spec: "600 mm" },
@@ -938,7 +938,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "15",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/shoe-rack.jpg",
     summary: "Slanted pull-out wardrobe shoe tray keeping footwear neat, aired, and easy to pick.",
     variants: [
       { sno: "134", spec: "600 mm" },
@@ -951,7 +951,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "15",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/wardrobe-uplifter.jpg",
     summary: "Pull-down hydraulic closet rod bringing high wardrobe hanging space comfortably within reach.",
     variants: [{ sno: "136", spec: "Standard" }]
   },
@@ -961,7 +961,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "15",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/iron-board.jpg",
     summary: "Space-saving foldable ironing board that slides smoothly out of a wardrobe shelf bay.",
     variants: [{ sno: "137", spec: "Standard" }]
   },
@@ -971,7 +971,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "15",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/single-trouser-rack.jpg",
     summary: "Compact side-mounted single-arm pull-out rack for narrower wardrobe bays.",
     variants: [{ sno: "138", spec: "Standard" }]
   },
@@ -981,7 +981,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "16",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/double-trouser-rack.jpg",
     summary: "Twin-side pull-out trouser holder doubling hanger capacity inside compact closets.",
     variants: [{ sno: "139", spec: "Standard" }]
   },
@@ -991,7 +991,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "16",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/revolving-shoe-rack.jpg",
     summary: "360-degree rotating vertical shoe tower maximizing footwear storage in tight wardrobe corners.",
     variants: [
       { sno: "140", spec: "8 Layer" },
@@ -1004,7 +1004,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "16",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/cloth-hanging-rack.jpg",
     summary: "Top-mounted extendable valet rail ideal for shallow wardrobes and daily outfit prep.",
     variants: [{ sno: "142", spec: "Standard" }]
   },
@@ -1014,7 +1014,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "16",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/hanging-rod.jpg",
     summary: "Strong aluminium wardrobe hanger rod supplied in standard 3-metre length.",
     variants: [{ sno: "143", spec: "3 MTR" }]
   },
@@ -1024,7 +1024,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "16",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/rod-bracket.jpg",
     summary: "Matching side support bracket pair engineered to hold the wardrobe hanging rod securely.",
     variants: [{ sno: "144", spec: "Set" }]
   },
@@ -1333,7 +1333,7 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "21",
-    image: "assets/aluminium-profiles.jpg",
+    image: "assets/products/sink-profile-bracket.jpg",
     summary: "Dedicated fixing bracket kit for fast, secure mounting of kitchen sink profiles.",
     variants: [{ sno: "228", spec: "Standard" }]
   },
@@ -1343,7 +1343,7 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "21",
-    image: "assets/aluminium-profiles.jpg",
+    image: "assets/products/l-connector.jpg",
     summary: "Precision right-angle metal bracket ensuring rigid corners on aluminium shutter frames.",
     variants: [{ sno: "229", spec: "Standard" }]
   },
@@ -1353,7 +1353,7 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "21",
-    image: "assets/aluminium-profiles.jpg",
+    image: "assets/products/j-c-gola-connector.jpg",
     summary: "Corner joining bracket built to align J Gola and C Gola channel runs cleanly.",
     variants: [{ sno: "230", spec: "Standard" }]
   },
@@ -1366,7 +1366,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Drawer Systems",
     page: "EXT",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/soft-close-telescopic-45kg.jpg",
     summary: "Full-extension ball-bearing telescopic drawer slide rated for 35 kg daily load.",
     variants: [
       { sno: "231", spec: "8\" (15 Sets/Box)" },
@@ -1384,7 +1384,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Drawer Systems",
     page: "EXT",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/soft-close-telescopic-45kg.jpg",
     summary: "Heavy-duty dampened soft-close ball-bearing channel built for 45 kg modular drawers.",
     variants: [
       { sno: "238", spec: "10\" (10 Sets/Box)" },
@@ -1401,7 +1401,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Drawer Systems",
     page: "EXT",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/heavy-duty-slide-80kg.jpg",
     summary: "Corrosion-resistant stainless steel telescopic drawer runner ideal for wet kitchen zones.",
     variants: [
       { sno: "244", spec: "10\" (10 Sets/Box)" },
@@ -1418,7 +1418,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Drawer Systems",
     page: "EXT",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/heavy-duty-slide-80kg.jpg",
     summary: "Reinforced extra-heavy drawer slide engineered for deep crockery and utility drawers up to 80 kg.",
     variants: [
       { sno: "250", spec: "20\" (6 Sets/Box)" },
@@ -1432,7 +1432,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Drawer Systems",
     page: "EXT",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/glass-slim-box-drawer.jpg",
     summary: "Anthracite double-wall slim drawer box accented with tempered side glass panels for full visibility.",
     variants: [
       { sno: "253", spec: "500 × 84 mm — Anthracite" },
@@ -1446,7 +1446,7 @@ window.WELKIN_PRODUCTS = [
     category: "drawers",
     section: "Drawer Systems",
     page: "EXT",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/drawer-front-connector.jpg",
     summary: "Matching front-panel connector brackets and add-on gallery rails for inner drawers and grain trolleys.",
     variants: [
       { sno: "256", spec: "84 mm Glass Front Connector — Anthracite" },
@@ -1460,7 +1460,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "EXT",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/ss-thali-bowl-partition.jpg",
     summary: "Modular stainless steel drawer dividers holding stacked thalis, bowls, and dinnerware securely.",
     variants: [
       { sno: "259", spec: "Thali Partition SS (5 Pcs/Box)" },
@@ -1473,7 +1473,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "EXT",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/pvc-plate-bowl-holders.jpg",
     summary: "Easy-clean molded drawer organizers keeping everyday plates and bowls upright inside deep drawers.",
     variants: [
       { sno: "261", spec: "PVC Plate Holder (350 mm)" },
@@ -1487,7 +1487,7 @@ window.WELKIN_PRODUCTS = [
     category: "kitchen",
     section: "Kitchen Accessories",
     page: "EXT",
-    image: "assets/drawer-system.jpg",
+    image: "assets/products/wooden-cutlery-adjustable.jpg",
     summary: "Warm solid-tone wooden modular drawer inserts tailored for 600 mm spice and dinner-plate storage.",
     variants: [
       { sno: "264", spec: "Wooden Spice Rack (600 mm)" },
@@ -1501,7 +1501,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Kitchen Accessories",
     page: "EXT",
-    image: "assets/hero-kitchen.jpg",
+    image: "assets/products/sliding-waste-bin.jpg",
     summary: "Dual-bucket pull-out waste separator designed for dry and wet kitchen segregation.",
     variants: [
       { sno: "267", spec: "7 L + 7 L (1 Set/Box)" },
@@ -1516,7 +1516,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Furniture Fittings",
     page: "EXT",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/3d-hinge.jpg",
     summary: "5-hole soft-close concealed hinge finished in deep matte black for dark cabinetry.",
     variants: [
       { sno: "269", spec: "0 Crank — Matte Black" },
@@ -1530,7 +1530,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Furniture Fittings",
     page: "EXT",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/3d-ss-hinge.jpg",
     summary: "Extended-cup hydraulic hinge engineered for heavy 22–32 mm thick shutter panels.",
     variants: [
       { sno: "272", spec: "0 Crank (50 Sets/Ctn)" },
@@ -1544,7 +1544,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Furniture Fittings",
     page: "EXT",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/165-deg-corner-hinge.jpg",
     summary: "Specialized concealed hydraulic hinge for tight blind-corner cabinet door junctions.",
     variants: [{ sno: "275", spec: "90° Soft Close (50 Sets/Ctn)" }]
   },
@@ -1554,7 +1554,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Furniture Fittings",
     page: "EXT",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/gas-shocker.jpg",
     summary: "Precision hydraulic cabinet gas struts available across four calibrated lifting forces.",
     variants: [
       { sno: "276", spec: "50 N (2 Pcs/Box)" },
@@ -1569,7 +1569,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Furniture Fittings",
     page: "EXT",
-    image: "assets/hero-kitchen.jpg",
+    image: "assets/products/bifold.jpg",
     summary: "Touch-controlled motorized bi-fold overhead lift mechanism for modern handle-less wall units.",
     variants: [{ sno: "280", spec: "Motorized Kit" }]
   },
@@ -1579,7 +1579,7 @@ window.WELKIN_PRODUCTS = [
     category: "hardware",
     section: "Furniture Fittings",
     page: "EXT",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/bed-fitting.jpg",
     summary: "Heavy-gauge gas-assisted storage bed lifting mechanism tested for 150 kg per set.",
     variants: [{ sno: "281", spec: "1500 mm / 4 mm (150 kg/Set)" }]
   },
@@ -1589,7 +1589,7 @@ window.WELKIN_PRODUCTS = [
     category: "hinges",
     section: "Sliding Systems",
     page: "EXT",
-    image: "assets/hinges-handles.jpg",
+    image: "assets/products/new-sliding-system-reversible.jpg",
     summary: "Inset dual-panel wardrobe sliding system combining silent soft-open and soft-close damping.",
     variants: [
       { sno: "282", spec: "Inset Kit (15 Sets/Box)" },
@@ -1605,7 +1605,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "EXT",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/rattan-basket.jpg",
     summary: "Full-extension soft-close wardrobe pull-out basket framed with crisp tempered glass sides.",
     variants: [
       { sno: "285", spec: "600 mm (Soft Close)" },
@@ -1618,7 +1618,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "EXT",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/cloth-hanging-rack.jpg",
     summary: "Space-saving ceiling-mounted pull-out rails for coats, ties, belts, and folded sarees.",
     variants: [
       { sno: "287", spec: "Hanger Pull-Out (115 × 455 mm)" },
@@ -1632,7 +1632,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "EXT",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/decoration-shelf.jpg",
     summary: "Soft-lined divided wardrobe organizer trays protecting watches, eyewear, and fine accessories.",
     variants: [
       { sno: "290", spec: "Leatherette Box — 600 mm" },
@@ -1646,7 +1646,7 @@ window.WELKIN_PRODUCTS = [
     category: "wardrobe",
     section: "Wardrobe Accessories",
     page: "EXT",
-    image: "assets/wardrobe-accessories.jpg",
+    image: "assets/products/wardrobe-uplifter.jpg",
     summary: "Telescopic upper-wardrobe pull-down clothes lift bringing high rails effortlessly within reach.",
     variants: [
       { sno: "293", spec: "W 764–1064 × D 200 × H 720 mm" },
