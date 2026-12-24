@@ -5,43 +5,28 @@
   const WHATSAPP_NUMBER = "918800560052";
   const CONTACT_EMAIL = "welkinoverseas@hotmail.com";
   const BRAND_NAME = "Wellkin German";
+  // Optional: set official Instagram profile URL & handle to reveal links across Contact, Footer & Mobile Drawer
+  const INSTAGRAM_URL = "";
+  const INSTAGRAM_HANDLE = "";
 
   const CATEGORIES = window.WELKIN_CATEGORIES || [];
   const PRODUCTS = window.WELKIN_PRODUCTS || [];
+  const REDUCED_MOTION = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // Flatten all variants into exact S. No. rows
   const ALL_SKUS = PRODUCTS.flatMap((product) =>
     product.variants.map((variant) => ({
       sno: variant.sno,
       spec: variant.spec,
+      image: variant.image || product.image,
       productId: product.id,
       productName: product.name,
       category: product.category,
       section: product.section,
       page: product.page,
-      image: product.image,
-      profileShape: product.profileShape || null,
       summary: product.summary
     }))
   ).sort((a, b) => Number(a.sno) - Number(b.sno));
-
-  // Vector cross-section diagrams for aluminium profiles
-  const PROFILE_SVGS = {
-    "g-profile": '<path d="M18 14h8v46c0 6 4 8 10 8h30c6 0 10-3 10-9V24h10M86 38h18M96 34l8 4-8 4" />',
-    "glass-45": '<path d="M18 14h18v12h-8v38h66V38H34v26M52 64v-8h8v8M72 64v-8h8v8" />',
-    "handle-45": '<path d="M18 14h16v14h-6v36h66V38H44V26h14M52 64v-8h8v8M72 64v-8h8v8" />',
-    "bindi-45": '<path d="M24 64V30h12v-8M36 22a6 6 0 1 1 8-5 6 6 0 0 1-8 5M24 64h68V38H36M50 64v-8h8v8M70 64v-8h8v8" />',
-    "glass-22": '<path d="M36 14h48v54H36V42h24V14M36 28h12M76 46h8M76 58h8" />',
-    "handle-22": '<path d="M38 14a7 7 0 0 1 14 0v14h32v40H38V28M52 28v16H38" />',
-    "glass-50": '<path d="M16 24h20v8H24v28h72V32H24M44 60v-5M66 60v-5M88 46h8" />',
-    "handle-50": '<path d="M16 34h16V20a6 6 0 1 1 12 0v14h52v28H16V34Z" />',
-    "j-gola": '<path d="M20 18h10v38c0 6 4 8 10 8h54V54H84M40 64v-8h10v8M58 64v-8h10v8" />',
-    "c-gola": '<path d="M18 22h10v30c0 7 5 10 12 10h40c7 0 12-3 12-10V22h8M44 62v-8h10v8M62 62v-8h10v8" />',
-    "top-gola": '<path d="M20 58V34h16l34 24V12M70 36h26M86 31l10 5-10 5M20 58h52" />',
-    "j-profile": '<path d="M20 62h64V18c-8-4-20-3-26 3h16v30H20" />',
-    "inlay": '<path d="M24 62h72v-10H68V34l6-4-8-14h-12l-8 14 6 4v18H24v10Z" />',
-    "sink": '<path d="M28 16h64v50H28V16ZM28 36h64M64 16v20" />'
-  };
 
   // Finish swatches (for visual dots & quick filter chips)
   const FINISH_FILTERS = [
@@ -57,6 +42,20 @@
     { key: "white", label: "White", color: "#f2f4f7" },
     { key: "wooden", label: "Wooden", color: "#9e734b" },
     { key: "glass", label: "Glass", color: "#cfe3ec" }
+  ];
+
+  // Featured flagship profiles for Interactive Profile & Finish Studio
+  const STUDIO_PROFILE_IDS = [
+    "j-gola",
+    "c-gola",
+    "g-profile-1-2kg",
+    "45mm-glass-profile-no-seal",
+    "45mm-bindi-handle-no-seal",
+    "top-gola-with-seal",
+    "j-profile",
+    "22mm-handle-profile",
+    "50mm-glass-profile",
+    "f-profile-handle"
   ];
 
   // Signature hero products shown in the horizontal highlights track
@@ -107,9 +106,11 @@
     `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
   const defaultWaMsg =
-    `Hello ${BRAND_NAME}, I explored your 2025–26 online catalogue and would like product details and availability.`;
+    `Hello ${BRAND_NAME}, I explored your online catalogue and would like product details and availability.`;
   const pdfWaMsg =
-    `Hello ${BRAND_NAME}, please share the official 2025–26 product catalogue PDF on WhatsApp.`;
+    `Hello ${BRAND_NAME}, please share the official product catalogue PDF on WhatsApp.`;
+  const feedbackMsg =
+    `Hello ${BRAND_NAME}, I would like to share real photos and feedback from an installation using Wellkin German hardware.`;
 
   ["mobileWaBtn", "heroSlideWaBtn", "aboutWaBtn", "cardWaLink", "ctaWaBtn", "sidebarWaLink", "footerWaIcon", "fabWaBtn"].forEach((id) => {
     const el = document.getElementById(id);
@@ -117,6 +118,34 @@
   });
   const catWaPdfBtn = document.getElementById("catWaPdfBtn");
   if (catWaPdfBtn) catWaPdfBtn.href = makeWaUrl(pdfWaMsg);
+  const feedbackWaBtn = document.getElementById("feedbackWaBtn");
+  if (feedbackWaBtn) feedbackWaBtn.href = makeWaUrl(feedbackMsg);
+  const feedbackMailBtn = document.getElementById("feedbackMailBtn");
+  if (feedbackMailBtn) feedbackMailBtn.href = makeMailUrl(`${BRAND_NAME} Installation Feedback`, feedbackMsg);
+
+  // Optional Instagram wiring (only visible when INSTAGRAM_URL is provided)
+  if (INSTAGRAM_URL) {
+    const label = INSTAGRAM_HANDLE ? `Follow ${INSTAGRAM_HANDLE} on Instagram` : "Follow on Instagram";
+    const cBar = document.getElementById("contactInstaBar");
+    const cLink = document.getElementById("contactInstaLink");
+    const cLabel = document.getElementById("contactInstaLabel");
+    const fIcon = document.getElementById("footerInstaIcon");
+    const mLink = document.getElementById("mobileInstaLink");
+    if (cBar && cLink) {
+      cLink.href = INSTAGRAM_URL;
+      if (cLabel) cLabel.textContent = label;
+      cBar.hidden = false;
+    }
+    if (fIcon) {
+      fIcon.href = INSTAGRAM_URL;
+      fIcon.hidden = false;
+    }
+    if (mLink) {
+      mLink.href = INSTAGRAM_URL;
+      mLink.textContent = INSTAGRAM_HANDLE ? `Instagram (${INSTAGRAM_HANDLE})` : "Instagram";
+      mLink.hidden = false;
+    }
+  }
 
   // Sync dynamic catalogue counts
   const setTxt = (id, val) => {
@@ -124,10 +153,20 @@
     if (el) el.textContent = String(val);
   };
   setTxt("trustSkuCount", ALL_SKUS.length);
-  setTxt("aboutStatSkus", ALL_SKUS.length);
-  setTxt("aboutStatFamilies", PRODUCTS.length);
-  setTxt("bandSkus", ALL_SKUS.length);
-  setTxt("bandFamilies", PRODUCTS.length);
+  ["aboutStatSkus", "bandSkus"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.textContent = String(ALL_SKUS.length);
+      el.dataset.countTo = String(ALL_SKUS.length);
+    }
+  });
+  ["aboutStatFamilies", "bandFamilies"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.textContent = String(PRODUCTS.length);
+      el.dataset.countTo = String(PRODUCTS.length);
+    }
+  });
   setTxt("year", new Date().getFullYear());
 
   // Category lookup helpers
@@ -183,33 +222,102 @@
     }, 2400);
   };
 
-  // ---------- Sticky Header + Back to Top ----------
+  // ---------- Interactive 3D Tilt + Specular Sheen ----------
+  const attachTiltAndSheen = (el, maxDeg = 5.5) => {
+    if (!el || REDUCED_MOTION || window.matchMedia("(pointer: coarse)").matches) return;
+    el.addEventListener("pointermove", (e) => {
+      const rect = el.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const px = (e.clientX - rect.left) / rect.width;
+      const py = (e.clientY - rect.top) / rect.height;
+      const rotY = (px - 0.5) * maxDeg * 2;
+      const rotX = (0.5 - py) * maxDeg * 2;
+      el.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+      el.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
+      el.style.transform = `perspective(920px) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+    });
+    el.addEventListener("pointerleave", () => {
+      el.style.transform = "";
+    });
+  };
+
+  // ---------- Interactive 2.2x Inspection Loupe ----------
+  const attachLoupe = (containerEl, imgEl, loupeEl, isEnabledFn) => {
+    if (!containerEl || !imgEl || !loupeEl || window.matchMedia("(pointer: coarse)").matches) return;
+    const zoom = 2.2;
+    const update = (e) => {
+      if (isEnabledFn && !isEnabledFn()) {
+        loupeEl.classList.remove("is-active");
+        return;
+      }
+      const rect = containerEl.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      if (x < 0 || y < 0 || x > rect.width || y > rect.height) {
+        loupeEl.classList.remove("is-active");
+        return;
+      }
+      const src = imgEl.currentSrc || imgEl.src;
+      const bgW = rect.width * zoom;
+      const bgH = rect.height * zoom;
+      const pctX = x / rect.width;
+      const pctY = y / rect.height;
+      loupeEl.style.left = `${x}px`;
+      loupeEl.style.top = `${y}px`;
+      loupeEl.style.backgroundImage = `url("${src}")`;
+      loupeEl.style.backgroundSize = `${bgW}px ${bgH}px`;
+      loupeEl.style.backgroundPosition = `${-(pctX * bgW - loupeEl.offsetWidth / 2)}px ${-(pctY * bgH - loupeEl.offsetHeight / 2)}px`;
+      loupeEl.classList.add("is-active");
+    };
+    containerEl.addEventListener("pointermove", update);
+    containerEl.addEventListener("pointerleave", () => {
+      loupeEl.classList.remove("is-active");
+    });
+  };
+
+  // ---------- Sticky Glass Header + Scroll Progress + Hero Parallax ----------
   const siteHeader = document.getElementById("siteHeader");
   const backToTop = document.getElementById("backToTop");
-  const onScroll = () => {
+  const progressBar = document.getElementById("scrollProgressBar");
+  const heroSection = document.querySelector(".hero");
+  let scrollRaf = false;
+
+  const updateScrollEffects = () => {
+    scrollRaf = false;
     const y = window.scrollY;
     if (siteHeader) {
-      const scrolled = y > 40;
+      const scrolled = y > 36;
       siteHeader.classList.toggle("is-scrolled", scrolled);
       siteHeader.classList.toggle("is-transparent", !scrolled);
     }
     if (backToTop) {
-      backToTop.classList.toggle("is-visible", y > 480);
+      backToTop.classList.toggle("is-visible", y > 520);
+    }
+    if (progressBar) {
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const pct = Math.max(0, Math.min(1, y / maxScroll));
+      progressBar.style.transform = `scaleX(${pct.toFixed(4)})`;
+    }
+    if (heroSection && !REDUCED_MOTION && y < window.innerHeight * 1.15) {
+      heroSection.style.setProperty("--hero-parallax", `${(y * 0.22).toFixed(1)}px`);
+    }
+  };
+  const onScroll = () => {
+    if (!scrollRaf) {
+      scrollRaf = true;
+      window.requestAnimationFrame(updateScrollEffects);
     }
   };
   window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+  updateScrollEffects();
 
-  if (backToTop) {
-    backToTop.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-  }
+  backToTop?.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
 
   // ---------- Hero Carousel ----------
   const heroSlides = Array.from(document.querySelectorAll(".hero-slide"));
   const heroBullets = Array.from(document.querySelectorAll(".hero-bullet"));
-  const heroSection = document.querySelector(".hero");
   let currentSlide = 0;
   let slideTimer = null;
 
@@ -229,8 +337,8 @@
 
   const startAutoplay = () => {
     stopAutoplay();
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    slideTimer = setInterval(() => goToSlide(currentSlide + 1), 6200);
+    if (REDUCED_MOTION) return;
+    slideTimer = setInterval(() => goToSlide(currentSlide + 1), 6400);
   };
   const stopAutoplay = () => {
     if (slideTimer) {
@@ -272,7 +380,152 @@
     startAutoplay();
   }
 
-  // ---------- Populate Mega Menu, Mobile Accordion, Range Grid, Contents, Footer ----------
+  // ---------- Interactive Profile & Finish Studio ----------
+  const studioTabsEl = document.getElementById("studioTabs");
+  const studioStageEl = document.getElementById("studioStage");
+  const studioImgEl = document.getElementById("studioImg");
+  const studioImgWrapEl = document.getElementById("studioImgWrap");
+  const studioLoupeEl = document.getElementById("studioLoupe");
+  const studioZoomToggleEl = document.getElementById("studioZoomToggle");
+  const studioSwatchesEl = document.getElementById("studioSwatches");
+  const studioAddBtn = document.getElementById("studioAddBtn");
+  const studioWaBtn = document.getElementById("studioWaBtn");
+  const studioQvBtn = document.getElementById("studioQvBtn");
+
+  const studioProfiles = STUDIO_PROFILE_IDS.map((id) => PRODUCTS.find((p) => p.id === id)).filter(Boolean);
+  let studioZoomEnabled = true;
+  let studioProduct = studioProfiles[0] || PRODUCTS.find((p) => p.category === "profiles");
+  let studioVarIdx = 0;
+
+  const swapImgSmooth = (img, src, alt) => {
+    if (!img) return;
+    if (img.getAttribute("src") === src) return;
+    img.src = src;
+    img.alt = alt;
+    img.classList.remove("is-swapping");
+    void img.offsetWidth;
+    img.classList.add("is-swapping");
+  };
+
+  const renderStudio = () => {
+    if (!studioProduct) return;
+    const activeVar = studioProduct.variants[studioVarIdx] || studioProduct.variants[0];
+    const imgSrc = activeVar.image || studioProduct.image;
+
+    if (studioTabsEl) {
+      studioTabsEl.innerHTML = studioProfiles
+        .map((p) => {
+          const shortName = p.name
+            .replace(" Profile", "")
+            .replace(" (Without Seal)", "")
+            .replace(" (With Seal)", "");
+          return `
+            <button
+              class="studio-tab ${p.id === studioProduct.id ? "is-active" : ""}"
+              type="button"
+              role="tab"
+              aria-selected="${p.id === studioProduct.id ? "true" : "false"}"
+              data-studio-prod="${esc(p.id)}"
+            >${esc(shortName)}</button>
+          `;
+        })
+        .join("");
+    }
+
+    swapImgSmooth(studioImgEl, imgSrc, `${studioProduct.name} — ${activeVar.spec}`);
+    setTxt("studioSnoPill", `S. No. #${activeVar.sno}`);
+    setTxt("studioCategory", catNameMap.get(studioProduct.category) || studioProduct.section);
+    setTxt("studioTitle", studioProduct.name);
+    setTxt("studioSummary", studioProduct.summary);
+    setTxt("studioActiveFinish", activeVar.spec);
+    setTxt("studioActivePage", `Page ${studioProduct.page}`);
+
+    const dotEl = document.getElementById("studioActiveDot");
+    if (dotEl) {
+      dotEl.style.background = getSwatchColor(activeVar.spec) || "#b6bec7";
+    }
+
+    if (studioSwatchesEl) {
+      studioSwatchesEl.innerHTML = studioProduct.variants
+        .map(
+          (v, idx) => `
+            <button
+              class="studio-swatch ${idx === studioVarIdx ? "is-active" : ""}"
+              type="button"
+              data-studio-var="${idx}"
+              aria-pressed="${idx === studioVarIdx ? "true" : "false"}"
+            >
+              ${swatchDotHtml(v.spec)}
+              <span>${esc(v.spec)}</span>
+            </button>
+          `
+        )
+        .join("");
+    }
+
+    if (studioAddBtn) {
+      studioAddBtn.dataset.addSku = activeVar.sno;
+    }
+    if (studioWaBtn) {
+      const msg = `Hello ${BRAND_NAME}, please share details and availability for ${studioProduct.name} — ${activeVar.spec} (S. No. ${activeVar.sno}).`;
+      studioWaBtn.href = makeWaUrl(msg);
+    }
+  };
+
+  if (studioProduct) {
+    renderStudio();
+    attachTiltAndSheen(studioStageEl, 4.5);
+    attachLoupe(studioImgWrapEl, studioImgEl, studioLoupeEl, () => studioZoomEnabled);
+
+    studioZoomToggleEl?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      studioZoomEnabled = !studioZoomEnabled;
+      studioZoomToggleEl.setAttribute("aria-pressed", String(studioZoomEnabled));
+      studioZoomToggleEl.textContent = studioZoomEnabled ? "Hover to Zoom 2.2×" : "Zoom Off";
+      if (!studioZoomEnabled) studioLoupeEl?.classList.remove("is-active");
+    });
+
+    studioImgWrapEl?.addEventListener("click", () => {
+      const activeVar = studioProduct.variants[studioVarIdx] || studioProduct.variants[0];
+      openQuickView(studioProduct.id, activeVar.sno);
+    });
+
+    studioQvBtn?.addEventListener("click", () => {
+      const activeVar = studioProduct.variants[studioVarIdx] || studioProduct.variants[0];
+      openQuickView(studioProduct.id, activeVar.sno);
+    });
+
+    studioTabsEl?.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-studio-prod]");
+      if (!btn) return;
+      const found = studioProfiles.find((p) => p.id === btn.dataset.studioProd);
+      if (!found) return;
+      studioProduct = found;
+      studioVarIdx = 0;
+      renderStudio();
+    });
+
+    const pickStudioVariant = (idx) => {
+      if (!studioProduct.variants[idx] || idx === studioVarIdx) return;
+      studioVarIdx = idx;
+      renderStudio();
+    };
+    studioSwatchesEl?.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-studio-var]");
+      if (btn) pickStudioVariant(Number(btn.dataset.studioVar));
+    });
+    studioSwatchesEl?.addEventListener("mouseover", (e) => {
+      const btn = e.target.closest("[data-studio-var]");
+      if (btn && !window.matchMedia("(pointer: coarse)").matches) {
+        pickStudioVariant(Number(btn.dataset.studioVar));
+      }
+    });
+  }
+
+  // Attach tilt to feature band editorial photos
+  document.querySelectorAll(".interactive-tilt").forEach((el) => attachTiltAndSheen(el, 3.2));
+
+  // ---------- Populate Mega Menu, Mobile Accordion, Range Grid, Contents, Finish Gallery, Footer ----------
   const megaGrid = document.getElementById("megaGrid");
   if (megaGrid) {
     megaGrid.innerHTML =
@@ -286,9 +539,7 @@
             </a>
             <ul>
               ${sample
-                .map(
-                  (p) => `<li><a href="#catalogue" data-quick-product="${p.id}">${esc(p.name)}</a></li>`
-                )
+                .map((p) => `<li><a href="#catalogue" data-quick-product="${p.id}">${esc(p.name)}</a></li>`)
                 .join("")}
             </ul>
           </div>
@@ -296,9 +547,9 @@
       }).join("") +
       `
         <div class="mega-promo">
-          <strong>Catalogue 2025–26</strong>
+          <strong>Catalogue</strong>
           <p>${ALL_SKUS.length} listed Wellkin German items &mdash; search by S. No., size, or finish.</p>
-          <a class="btn btn-gold btn-sm" href="#catalogue">Open Full Catalogue</a>
+          <a class="btn btn-primary btn-sm" href="#catalogue">Open Full Catalogue</a>
         </div>
       `;
   }
@@ -333,10 +584,10 @@
         <button class="range-card range-card-cta" type="button" data-select-cat="all" data-open-table="true">
           <div class="range-body">
             <div class="range-cta-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
             </div>
-            <h3>Full 2025–26 Catalogue</h3>
-            <p>Open all ${ALL_SKUS.length} listed items from S. No. 1–330 in a crisp index sheet.</p>
+            <h3>Full Catalogue Index</h3>
+            <p>Browse all ${ALL_SKUS.length} listed items from S. No. 1–330 in a searchable index sheet.</p>
             <span class="range-link">
               Open Index
               <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -361,13 +612,48 @@
       .join("");
   }
 
+  // Authentic Material & Finish Gallery (real studio renders, clickable to filter catalogue)
+  const finishGalleryEl = document.getElementById("finishGallery");
+  if (finishGalleryEl) {
+    const gallerySpecs = [
+      { key: "anodized", label: "Anodized Matt", color: "#b6bec7", img: "assets/products/finishes/j-gola-anodized-matt.jpg", note: "J Gola · Satin architectural silver" },
+      { key: "rose gold", label: "Rose Gold", color: "#c88d7c", img: "assets/products/finishes/j-gola-rose-gold.jpg", note: "J Gola · Warm brushed copper-rose" },
+      { key: "brush gold", label: "Brush Gold", color: "#c6a24b", img: "assets/products/finishes/c-gola-brush-gold.jpg", note: "C Gola · Refined champagne brass" },
+      { key: "black", label: "Matte Black", color: "#1d2024", img: "assets/products/finishes/g-1-2kg-black.jpg", note: "G Profile 1.2 KG · Deep stealth anodized" },
+      { key: "iron grey", label: "Iron Grey", color: "#585f67", img: "assets/products/finishes/g-1-2kg-iron-grey.jpg", note: "G Profile 1.2 KG · Graphite metallic" },
+      { key: "ss brush", label: "SS Brush", color: "#9da6ae", img: "assets/products/finishes/c-gola-ss-brush.jpg", note: "C Gola · Linear brushed steel" }
+    ];
+    finishGalleryEl.innerHTML = gallerySpecs
+      .map((item) => {
+        const count = ALL_SKUS.filter((s) => `${s.spec} ${s.productName}`.toLowerCase().includes(item.key)).length;
+        return `
+          <button class="finish-gallery-card" type="button" data-pick-finish-jump="${esc(item.key)}">
+            <div class="finish-gallery-img">
+              <img src="${esc(item.img)}" alt="${esc(item.label)} architectural finish" loading="lazy" />
+            </div>
+            <div class="finish-gallery-info">
+              <div class="finish-gallery-info-left">
+                <span class="swatch-dot swatch-dot-lg" style="background:${item.color}" aria-hidden="true"></span>
+                <div>
+                  <strong>${esc(item.label)}</strong>
+                  <span>${esc(item.note)}</span>
+                </div>
+              </div>
+              <span class="tree-count">${count} SKUs</span>
+            </div>
+          </button>
+        `;
+      })
+      .join("");
+  }
+
   const catalogueContents = document.getElementById("catalogueContents");
   if (catalogueContents) {
     catalogueContents.innerHTML = CATEGORIES.map(
       (cat) => `
         <li>
           <button type="button" data-select-cat="${cat.id}">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
             ${esc(cat.name)} (${getCategorySkuCount(cat.id)})
           </button>
         </li>
@@ -463,15 +749,13 @@
 
   const matchesFinish = (specText, nameText, finishKey) => {
     if (finishKey === "all") return true;
-    const hay = `${specText} ${nameText}`.toLowerCase();
-    return hay.includes(finishKey);
+    return `${specText} ${nameText}`.toLowerCase().includes(finishKey);
   };
 
   const renderCatalogue = () => {
     const q = searchQuery.trim().toLowerCase();
     const catFiltered = (cat) => activeCategory === "all" || cat === activeCategory;
 
-    // Filter families
     let filteredFamilies = PRODUCTS.filter((p) => {
       if (!catFiltered(p.category)) return false;
       if (activeFinish !== "all" && !p.variants.some((v) => matchesFinish(v.spec, p.name, activeFinish))) {
@@ -488,7 +772,6 @@
       );
     });
 
-    // Sort families
     filteredFamilies = [...filteredFamilies].sort((a, b) => {
       if (sortMode === "name") return a.name.localeCompare(b.name);
       if (sortMode === "category") {
@@ -498,7 +781,6 @@
       return Number(a.variants[0].sno) - Number(b.variants[0].sno);
     });
 
-    // Filter flat SKUs
     let filteredSkus = ALL_SKUS.filter((s) => {
       if (!catFiltered(s.category)) return false;
       if (!matchesFinish(s.spec, s.productName, activeFinish)) return false;
@@ -521,7 +803,6 @@
       });
     }
 
-    // Update active sidebar & finish chip UI
     document.querySelectorAll("[data-cat-tree]").forEach((btn) => {
       btn.classList.toggle("is-active", btn.dataset.catTree === activeCategory);
     });
@@ -545,21 +826,40 @@
 
       productListEl.innerHTML = filteredFamilies
         .map((p) => {
-          const firstVar = p.variants[0];
-          const waFamilyMsg = `Hello ${BRAND_NAME}, please share details and availability for ${p.name} (${getSnoRange(p.variants)}).`;
+          const selectedIdx = selectedVariantByProduct.get(p.id) || 0;
+          const activeVar = p.variants[selectedIdx] || p.variants[0];
+          const heroImg = (activeVar && activeVar.image) || p.image;
+          const hasMultiImg = p.variants.length > 1 && p.variants.some((v) => v.image && v.image !== p.image);
+          const waFamilyMsg = `Hello ${BRAND_NAME}, please share details and availability for ${p.name} — ${activeVar.spec} (S. No. ${activeVar.sno}).`;
           const visibleVariants =
             activeFinish === "all"
               ? p.variants
               : p.variants.filter((v) => matchesFinish(v.spec, p.name, activeFinish));
           const rows = visibleVariants.length > 0 ? visibleVariants : p.variants;
 
+          const inlineSwatchesHtml = hasMultiImg
+            ? `<div class="item-media-swatches" role="group" aria-label="Preview finish for ${esc(p.name)}">
+                ${p.variants
+                  .map((v, idx) => {
+                    const col = getSwatchColor(v.spec) || "#b6bec7";
+                    return `<button class="inline-swatch-btn ${idx === selectedIdx ? "is-active" : ""}" type="button" data-pick-inline="${esc(p.id)}" data-pick-index="${idx}" title="${esc(v.spec)} (S. No. #${esc(v.sno)})" aria-label="Preview ${esc(v.spec)}"><span style="background:${col}"></span></button>`;
+                  })
+                  .join("")}
+              </div>`
+            : "";
+
           return `
             <article class="product-item" id="prod-${esc(p.id)}">
-              <div class="item-media" data-qv="${esc(p.id)}" role="button" tabindex="0" aria-label="Open details for ${esc(p.name)}">
-                <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" />
-                <span class="zoom-hint" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
-                </span>
+              <div class="item-media-col">
+                <div class="item-media" data-qv="${esc(p.id)}" data-qv-sno="${esc(activeVar.sno)}" role="button" tabindex="0" aria-label="Open details for ${esc(p.name)}">
+                  <img src="${esc(heroImg)}" alt="${esc(p.name)} — ${esc(activeVar.spec)}" loading="lazy" />
+                  <div class="item-media-sheen" aria-hidden="true"></div>
+                  <span class="zoom-hint" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                  </span>
+                </div>
+                ${inlineSwatchesHtml}
+                <div class="item-media-caption"><strong>${esc(activeVar.spec)}</strong> &middot; S. No. #${esc(activeVar.sno)}</div>
               </div>
 
               <div class="item-body">
@@ -584,8 +884,9 @@
                       ${rows
                         .map((v) => {
                           const waSku = `Hello ${BRAND_NAME}, please share details and availability for ${p.name} — ${v.spec} (S. No. ${v.sno}).`;
+                          const isActive = v.sno === activeVar.sno;
                           return `
-                            <tr data-qv="${esc(p.id)}" data-qv-sno="${esc(v.sno)}" title="Click to preview ${esc(p.name)} — ${esc(v.spec)}">
+                            <tr class="${isActive ? "is-active" : ""}" data-qv="${esc(p.id)}" data-qv-sno="${esc(v.sno)}" title="Click to preview ${esc(p.name)} — ${esc(v.spec)}">
                               <td>#${esc(v.sno)}</td>
                               <td><span class="spec-cell">${swatchDotHtml(v.spec)}${esc(v.spec)}</span></td>
                               <td>
@@ -603,15 +904,17 @@
                 </div>
 
                 <div class="item-footer-actions">
-                  <button class="btn btn-outline-primary btn-sm" type="button" data-qv="${esc(p.id)}">Full Specs</button>
-                  <button class="btn btn-primary btn-sm" type="button" data-add-sku="${esc(firstVar.sno)}">+ Add First Variant</button>
-                  <a class="btn btn-wa btn-sm" href="${makeWaUrl(waFamilyMsg)}" target="_blank" rel="noopener noreferrer">Ask About Series</a>
+                  <button class="btn btn-outline-primary btn-sm" type="button" data-qv="${esc(p.id)}" data-qv-sno="${esc(activeVar.sno)}">Full Specs &amp; Zoom</button>
+                  <button class="btn btn-primary btn-sm" type="button" data-add-sku="${esc(activeVar.sno)}">+ Add Selected</button>
+                  <a class="btn btn-wa btn-sm" href="${makeWaUrl(waFamilyMsg)}" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                 </div>
               </div>
             </article>
           `;
         })
         .join("");
+
+      productListEl.querySelectorAll(".item-media").forEach((m) => attachTiltAndSheen(m, 4.5));
     } else if (activeView === "grid") {
       resultCountEl.textContent = `Showing ${filteredFamilies.length} product families (${filteredSkus.length} catalogue items)`;
       productGridEl.hidden = !hasMatches;
@@ -624,12 +927,14 @@
           const cardImg = (activeVariant && activeVariant.image) || p.image;
 
           return `
-            <article class="product-card">
+            <article class="product-card" id="grid-prod-${esc(p.id)}">
               <div class="card-media" data-qv="${esc(p.id)}" data-qv-sno="${esc(activeVariant.sno)}" role="button" tabindex="0" aria-label="View details for ${esc(p.name)}">
                 <img src="${esc(cardImg)}" alt="${esc(p.name)} — ${esc(activeVariant.spec)}" loading="lazy" />
+                <div class="item-media-sheen" aria-hidden="true"></div>
                 <span class="sno-badge">${getSnoRange(p.variants)}</span>
                 <span class="page-badge">P. ${esc(p.page)}</span>
               </div>
+              <div class="card-media-caption">${esc(activeVariant.spec)} &middot; S. No. #${esc(activeVariant.sno)}</div>
               <div class="card-body">
                 <span class="card-cat">${esc(catNameMap.get(p.category) || p.section)}</span>
                 <h3>${esc(p.name)}</h3>
@@ -658,6 +963,8 @@
           `;
         })
         .join("");
+
+      productGridEl.querySelectorAll(".card-media").forEach((m) => attachTiltAndSheen(m, 4.5));
     } else {
       resultCountEl.textContent = `Showing ${filteredSkus.length} catalogue rows (S. No. 1–330)`;
       tableWrapEl.hidden = !hasMatches;
@@ -666,7 +973,7 @@
         .map((s) => {
           const waText = `Hello ${BRAND_NAME}, please share details and availability for ${s.productName} — ${s.spec} (S. No. ${s.sno}).`;
           return `
-            <tr>
+            <tr data-qv="${esc(s.productId)}" data-qv-sno="${esc(s.sno)}">
               <td class="row-sno">${esc(s.sno)}</td>
               <td><strong>${esc(s.productName)}</strong></td>
               <td>${esc(catNameMap.get(s.category) || s.section)}</td>
@@ -685,15 +992,44 @@
     }
   };
 
+  // Smooth in-place variant swap for Detail View cards (no scroll jump!)
+  const swapDetailCardVariant = (productId, idx) => {
+    const p = PRODUCTS.find((item) => item.id === productId);
+    if (!p || !p.variants[idx]) return;
+    selectedVariantByProduct.set(productId, idx);
+    const v = p.variants[idx];
+    const card = document.getElementById(`prod-${productId}`);
+    if (!card) return;
+    const imgEl = card.querySelector(".item-media img");
+    swapImgSmooth(imgEl, v.image || p.image, `${p.name} — ${v.spec}`);
+    const mediaEl = card.querySelector(".item-media");
+    if (mediaEl) mediaEl.dataset.qvSno = v.sno;
+    const capEl = card.querySelector(".item-media-caption");
+    if (capEl) capEl.innerHTML = `<strong>${esc(v.spec)}</strong> &middot; S. No. #${esc(v.sno)}`;
+    card.querySelectorAll("[data-pick-inline]").forEach((b) => {
+      b.classList.toggle("is-active", Number(b.dataset.pickIndex) === idx);
+    });
+    card.querySelectorAll("tbody tr").forEach((r) => {
+      r.classList.toggle("is-active", r.dataset.qvSno === v.sno);
+    });
+    const addSel = card.querySelector(".item-footer-actions [data-add-sku]");
+    if (addSel) addSel.dataset.addSku = v.sno;
+    const fullBtn = card.querySelector(".item-footer-actions [data-qv]");
+    if (fullBtn) fullBtn.dataset.qvSno = v.sno;
+    const waBtn = card.querySelector(".item-footer-actions .btn-wa");
+    if (waBtn) {
+      waBtn.href = makeWaUrl(`Hello ${BRAND_NAME}, please share details and availability for ${p.name} — ${v.spec} (S. No. ${v.sno}).`);
+    }
+  };
+
   // View Switcher
   const setView = (view) => {
     activeView = view;
-    const map = [
+    [
       [listViewBtn, "detail"],
       [cardViewBtn, "grid"],
       [tableViewBtn, "table"]
-    ];
-    map.forEach(([btn, key]) => {
+    ].forEach(([btn, key]) => {
       if (!btn) return;
       const active = key === view;
       btn.classList.toggle("is-active", active);
@@ -738,10 +1074,7 @@
   };
   document.getElementById("resetFiltersBtn")?.addEventListener("click", resetAllFilters);
   activeResetBtn?.addEventListener("click", resetAllFilters);
-
-  document.getElementById("printCatalogueBtn")?.addEventListener("click", () => {
-    window.print();
-  });
+  document.getElementById("printCatalogueBtn")?.addEventListener("click", () => window.print());
 
   // Mobile sidebar category toggle
   const sidebarToggleBtn = document.getElementById("sidebarToggleBtn");
@@ -754,7 +1087,7 @@
     });
   }
 
-  // ---------- Quick-View Modal ----------
+  // ---------- Quick-View Modal (with Interactive 2.2x Loupe) ----------
   const qvBackdrop = document.getElementById("quickViewBackdrop");
   const qvModal = document.getElementById("quickViewModal");
   const qvContent = document.getElementById("qvContent");
@@ -779,11 +1112,12 @@
     qvContent.innerHTML = `
       <div class="qv-grid">
         <div class="qv-media-col">
-          <div class="qv-media">
+          <div class="qv-media" id="qvMediaBox">
             <img id="qvImg" src="${esc(qvImg)}" alt="${esc(p.name)} — ${esc(activeVar.spec)}" />
+            <div class="loupe-lens" id="qvLoupe" aria-hidden="true"></div>
           </div>
           <div class="qv-caption" id="qvCaption">
-            <strong>${esc(p.name)}</strong> &mdash; ${esc(activeVar.spec)} &middot; S. No. #${esc(activeVar.sno)}
+            <strong>${esc(p.name)}</strong> &mdash; ${esc(activeVar.spec)} &middot; S. No. #${esc(activeVar.sno)} &middot; Hover image to zoom
           </div>
         </div>
         <div class="qv-info">
@@ -830,6 +1164,8 @@
       </div>
     `;
 
+    attachLoupe(document.getElementById("qvMediaBox"), document.getElementById("qvImg"), document.getElementById("qvLoupe"));
+
     qvContent.querySelectorAll("[data-qv-pick]").forEach((row) => {
       row.addEventListener("click", (ev) => {
         if (ev.target.closest("button, a")) return;
@@ -839,20 +1175,17 @@
         selectedVariantByProduct.set(p.id, idx);
         qvContent.querySelectorAll("[data-qv-pick]").forEach((r) => r.classList.remove("is-active"));
         row.classList.add("is-active");
-        const imgEl = document.getElementById("qvImg");
-        if (imgEl) {
-          imgEl.src = v.image || p.image;
-          imgEl.alt = `${p.name} — ${v.spec}`;
-        }
+        swapImgSmooth(document.getElementById("qvImg"), v.image || p.image, `${p.name} — ${v.spec}`);
         const capEl = document.getElementById("qvCaption");
         if (capEl) {
-          capEl.innerHTML = `<strong>${esc(p.name)}</strong> &mdash; ${esc(v.spec)} &middot; S. No. #${esc(v.sno)}`;
+          capEl.innerHTML = `<strong>${esc(p.name)}</strong> &mdash; ${esc(v.spec)} &middot; S. No. #${esc(v.sno)} &middot; Hover image to zoom`;
         }
         const waBtn = document.getElementById("qvWaBtn");
         if (waBtn) {
           waBtn.href = makeWaUrl(`Hello ${BRAND_NAME}, please share complete details and availability for ${p.name} — ${v.spec} (S. No. ${v.sno}).`);
         }
-        if (activeView === "grid") renderCatalogue();
+        if (activeView === "detail") swapDetailCardVariant(p.id, idx);
+        else if (activeView === "grid") renderCatalogue();
       });
     });
 
@@ -1062,6 +1395,13 @@
   };
 
   document.addEventListener("click", (e) => {
+    const inlineSwatch = e.target.closest("[data-pick-inline]");
+    if (inlineSwatch) {
+      e.stopPropagation();
+      swapDetailCardVariant(inlineSwatch.dataset.pickInline, Number(inlineSwatch.dataset.pickIndex));
+      return;
+    }
+
     const treeBtn = e.target.closest("[data-cat-tree]");
     if (treeBtn) {
       activeCategory = treeBtn.dataset.catTree;
@@ -1186,7 +1526,7 @@
     }
     if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-qv]")) {
       e.preventDefault();
-      openQuickView(e.target.dataset.qv);
+      openQuickView(e.target.dataset.qv, e.target.dataset.qvSno || null);
     }
   });
 
@@ -1239,19 +1579,41 @@
     if (msg) window.location.href = makeMailUrl(`${BRAND_NAME} Inquiry`, msg);
   });
 
+  // ---------- Animated Stat Counters ----------
+  const animateCount = (el) => {
+    const target = Number(el.dataset.countTo);
+    if (!Number.isFinite(target) || target <= 0 || REDUCED_MOTION) return;
+    const duration = 900;
+    const start = performance.now();
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = String(Math.round(target * eased));
+      if (t < 1) requestAnimationFrame(tick);
+      else el.textContent = String(target);
+    };
+    requestAnimationFrame(tick);
+  };
+
   // ---------- Scroll Reveal Observer ----------
   const revealEls = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if ("IntersectionObserver" in window && !REDUCED_MOTION) {
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("is-visible");
+            entry.target.querySelectorAll("[data-count-to]").forEach((el) => {
+              if (!el.dataset.counted) {
+                el.dataset.counted = "1";
+                animateCount(el);
+              }
+            });
             io.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+      { threshold: 0.1, rootMargin: "0px 0px -36px 0px" }
     );
     revealEls.forEach((el) => io.observe(el));
   } else {

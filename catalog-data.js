@@ -1,5 +1,5 @@
-// Complete Wellkin German Catalogue 2025–26 Data
-// S. No. 1–230 from the 24-page Wellkin German Catalogue (S. No. 3 omitted in printed source).
+// Complete Wellkin German Catalogue Data
+// S. No. 1–230 from the 21-page Wellkin German Catalogue (S. No. 3 omitted in printed source).
 // S. No. 231–330: Extended Wellkin German Architectural Hardware Series.
 
 window.WELKIN_CATEGORIES = [
