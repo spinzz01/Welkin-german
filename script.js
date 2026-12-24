@@ -616,12 +616,12 @@
   const finishGalleryEl = document.getElementById("finishGallery");
   if (finishGalleryEl) {
     const gallerySpecs = [
-      { key: "anodized", label: "Anodized Matt", color: "#b6bec7", img: "assets/products/finishes/j-gola-anodized-matt.jpg", note: "J Gola · Satin architectural silver" },
-      { key: "rose gold", label: "Rose Gold", color: "#c88d7c", img: "assets/products/finishes/j-gola-rose-gold.jpg", note: "J Gola · Warm brushed copper-rose" },
-      { key: "brush gold", label: "Brush Gold", color: "#c6a24b", img: "assets/products/finishes/c-gola-brush-gold.jpg", note: "C Gola · Refined champagne brass" },
-      { key: "black", label: "Matte Black", color: "#1d2024", img: "assets/products/finishes/g-1-2kg-black.jpg", note: "G Profile 1.2 KG · Deep stealth anodized" },
-      { key: "iron grey", label: "Iron Grey", color: "#585f67", img: "assets/products/finishes/g-1-2kg-iron-grey.jpg", note: "G Profile 1.2 KG · Graphite metallic" },
-      { key: "ss brush", label: "SS Brush", color: "#9da6ae", img: "assets/products/finishes/c-gola-ss-brush.jpg", note: "C Gola · Linear brushed steel" }
+      { key: "anodized", label: "Anodized Matt", color: "#b6bec7", img: "assets/products/finishes/j-gola-anodized-matt.jpg?v=4", note: "J Gola · Satin architectural silver" },
+      { key: "rose gold", label: "Rose Gold", color: "#c88d7c", img: "assets/products/finishes/j-gola-rose-gold.jpg?v=4", note: "J Gola · Warm brushed copper-rose" },
+      { key: "brush gold", label: "Brush Gold", color: "#c6a24b", img: "assets/products/finishes/c-gola-brush-gold.jpg?v=4", note: "C Gola · Refined champagne brass" },
+      { key: "black", label: "Matte Black", color: "#1d2024", img: "assets/products/finishes/g-1-2kg-black.jpg?v=4", note: "G Profile 1.2 KG · Deep stealth anodized" },
+      { key: "iron grey", label: "Iron Grey", color: "#585f67", img: "assets/products/finishes/g-1-2kg-iron-grey.jpg?v=4", note: "G Profile 1.2 KG · Graphite metallic" },
+      { key: "ss brush", label: "SS Brush", color: "#9da6ae", img: "assets/products/finishes/c-gola-ss-brush.jpg?v=4", note: "C Gola · Linear brushed steel" }
     ];
     finishGalleryEl.innerHTML = gallerySpecs
       .map((item) => {

@@ -1036,16 +1036,16 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "17",
-    image: "assets/products/g-profile-1kg.jpg",
+    image: "assets/products/g-profile-1kg.jpg?v=4",
     profileShape: "g-profile",
     summary: "Lightweight extruded aluminium G-handle shutter edge profile in six designer finishes.",
     variants: [
-      { sno: "145", spec: "Anodized Matt", image: "assets/products/finishes/g-1kg-anodized-matt.jpg" },
-      { sno: "146", spec: "Rose Gold", image: "assets/products/finishes/g-1kg-rose-gold.jpg" },
-      { sno: "147", spec: "Brush Gold", image: "assets/products/finishes/g-1kg-brush-gold.jpg" },
-      { sno: "148", spec: "Black", image: "assets/products/finishes/g-1kg-black.jpg" },
-      { sno: "149", spec: "Iron Grey", image: "assets/products/finishes/g-1kg-iron-grey.jpg" },
-      { sno: "150", spec: "SS Brush", image: "assets/products/finishes/g-1kg-ss-brush.jpg" }
+      { sno: "145", spec: "Anodized Matt", image: "assets/products/finishes/g-1kg-anodized-matt.jpg?v=4" },
+      { sno: "146", spec: "Rose Gold", image: "assets/products/finishes/g-1kg-rose-gold.jpg?v=4" },
+      { sno: "147", spec: "Brush Gold", image: "assets/products/finishes/g-1kg-brush-gold.jpg?v=4" },
+      { sno: "148", spec: "Black", image: "assets/products/finishes/g-1kg-black.jpg?v=4" },
+      { sno: "149", spec: "Iron Grey", image: "assets/products/finishes/g-1kg-iron-grey.jpg?v=4" },
+      { sno: "150", spec: "SS Brush", image: "assets/products/finishes/g-1kg-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1054,16 +1054,16 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "17",
-    image: "assets/products/g-profile-1-2kg.jpg",
+    image: "assets/products/g-profile-1-2kg.jpg?v=4",
     profileShape: "g-profile",
     summary: "Heavier-gauge 1.2 kg aluminium G-profile for extra rigidity on wide drawers and shutters.",
     variants: [
-      { sno: "151", spec: "Anodized Matt", image: "assets/products/finishes/g-1-2kg-anodized-matt.jpg" },
-      { sno: "152", spec: "Rose Gold", image: "assets/products/finishes/g-1-2kg-rose-gold.jpg" },
-      { sno: "153", spec: "Brush Gold", image: "assets/products/finishes/g-1-2kg-brush-gold.jpg" },
-      { sno: "154", spec: "Black", image: "assets/products/finishes/g-1-2kg-black.jpg" },
-      { sno: "155", spec: "Iron Grey", image: "assets/products/finishes/g-1-2kg-iron-grey.jpg" },
-      { sno: "156", spec: "SS Brush", image: "assets/products/finishes/g-1-2kg-ss-brush.jpg" }
+      { sno: "151", spec: "Anodized Matt", image: "assets/products/finishes/g-1-2kg-anodized-matt.jpg?v=4" },
+      { sno: "152", spec: "Rose Gold", image: "assets/products/finishes/g-1-2kg-rose-gold.jpg?v=4" },
+      { sno: "153", spec: "Brush Gold", image: "assets/products/finishes/g-1-2kg-brush-gold.jpg?v=4" },
+      { sno: "154", spec: "Black", image: "assets/products/finishes/g-1-2kg-black.jpg?v=4" },
+      { sno: "155", spec: "Iron Grey", image: "assets/products/finishes/g-1-2kg-iron-grey.jpg?v=4" },
+      { sno: "156", spec: "SS Brush", image: "assets/products/finishes/g-1-2kg-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1072,16 +1072,16 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "17",
-    image: "assets/products/45mm-glass-profile-no-seal.jpg",
+    image: "assets/products/45mm-glass-profile-no-seal.jpg?v=4",
     profileShape: "glass-45",
     summary: "Wide architectural 45 mm glass shutter frame profile without rubber seal.",
     variants: [
-      { sno: "157", spec: "Anodized Matt", image: "assets/products/finishes/glass-45-anodized-matt.jpg" },
-      { sno: "158", spec: "Rose Gold", image: "assets/products/finishes/glass-45-rose-gold.jpg" },
-      { sno: "159", spec: "Brush Gold", image: "assets/products/finishes/glass-45-brush-gold.jpg" },
-      { sno: "160", spec: "Black", image: "assets/products/finishes/glass-45-black.jpg" },
-      { sno: "161", spec: "Iron Grey", image: "assets/products/finishes/glass-45-iron-grey.jpg" },
-      { sno: "162", spec: "SS Brush", image: "assets/products/finishes/glass-45-ss-brush.jpg" }
+      { sno: "157", spec: "Anodized Matt", image: "assets/products/finishes/glass-45-anodized-matt.jpg?v=4" },
+      { sno: "158", spec: "Rose Gold", image: "assets/products/finishes/glass-45-rose-gold.jpg?v=4" },
+      { sno: "159", spec: "Brush Gold", image: "assets/products/finishes/glass-45-brush-gold.jpg?v=4" },
+      { sno: "160", spec: "Black", image: "assets/products/finishes/glass-45-black.jpg?v=4" },
+      { sno: "161", spec: "Iron Grey", image: "assets/products/finishes/glass-45-iron-grey.jpg?v=4" },
+      { sno: "162", spec: "SS Brush", image: "assets/products/finishes/glass-45-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1090,16 +1090,16 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "17",
-    image: "assets/products/45mm-handle-profile-no-seal.jpg",
+    image: "assets/products/45mm-handle-profile-no-seal.jpg?v=4",
     profileShape: "handle-45",
     summary: "Integrated handle-edge 45 mm glass frame profile for clean grip-free cabinet fronts.",
     variants: [
-      { sno: "163", spec: "Anodized Matt", image: "assets/products/finishes/handle-45-anodized-matt.jpg" },
-      { sno: "164", spec: "Rose Gold", image: "assets/products/finishes/handle-45-rose-gold.jpg" },
-      { sno: "165", spec: "Brush Gold", image: "assets/products/finishes/handle-45-brush-gold.jpg" },
-      { sno: "166", spec: "Black", image: "assets/products/finishes/handle-45-black.jpg" },
-      { sno: "167", spec: "Iron Grey", image: "assets/products/finishes/handle-45-iron-grey.jpg" },
-      { sno: "168", spec: "SS Brush", image: "assets/products/finishes/handle-45-ss-brush.jpg" }
+      { sno: "163", spec: "Anodized Matt", image: "assets/products/finishes/handle-45-anodized-matt.jpg?v=4" },
+      { sno: "164", spec: "Rose Gold", image: "assets/products/finishes/handle-45-rose-gold.jpg?v=4" },
+      { sno: "165", spec: "Brush Gold", image: "assets/products/finishes/handle-45-brush-gold.jpg?v=4" },
+      { sno: "166", spec: "Black", image: "assets/products/finishes/handle-45-black.jpg?v=4" },
+      { sno: "167", spec: "Iron Grey", image: "assets/products/finishes/handle-45-iron-grey.jpg?v=4" },
+      { sno: "168", spec: "SS Brush", image: "assets/products/finishes/handle-45-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1108,14 +1108,14 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "18",
-    image: "assets/products/45mm-bindi-handle-no-seal.jpg",
+    image: "assets/products/45mm-bindi-handle-no-seal.jpg?v=4",
     profileShape: "bindi-45",
     summary: "45 mm glass frame profile with rounded Bindi-edge integrated pull grip.",
     variants: [
-      { sno: "169", spec: "Anodized Matt", image: "assets/products/finishes/bindi-45-anodized-matt.jpg" },
-      { sno: "170", spec: "Rose Gold", image: "assets/products/finishes/bindi-45-rose-gold.jpg" },
-      { sno: "171", spec: "Brush Gold", image: "assets/products/finishes/bindi-45-brush-gold.jpg" },
-      { sno: "172", spec: "Black", image: "assets/products/finishes/bindi-45-black.jpg" }
+      { sno: "169", spec: "Anodized Matt", image: "assets/products/finishes/bindi-45-anodized-matt.jpg?v=4" },
+      { sno: "170", spec: "Rose Gold", image: "assets/products/finishes/bindi-45-rose-gold.jpg?v=4" },
+      { sno: "171", spec: "Brush Gold", image: "assets/products/finishes/bindi-45-brush-gold.jpg?v=4" },
+      { sno: "172", spec: "Black", image: "assets/products/finishes/bindi-45-black.jpg?v=4" }
     ]
   },
   {
@@ -1124,15 +1124,15 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "18",
-    image: "assets/products/22mm-glass-profile.jpg",
+    image: "assets/products/22mm-glass-profile.jpg?v=4",
     profileShape: "glass-22",
     summary: "Slim 22 mm aluminium frame section for display cabinets and tall glass wardrobe doors.",
     variants: [
-      { sno: "173", spec: "Anodized Matt (With Seal)", image: "assets/products/finishes/glass-22-anodized-matt.jpg" },
-      { sno: "174", spec: "Rose Gold (With Seal)", image: "assets/products/finishes/glass-22-rose-gold.jpg" },
-      { sno: "175", spec: "Black (With Seal)", image: "assets/products/finishes/glass-22-black.jpg" },
-      { sno: "176", spec: "Brush Gold (With Seal)", image: "assets/products/finishes/glass-22-brush-gold.jpg" },
-      { sno: "177", spec: "SS Brush (Without Seal)", image: "assets/products/finishes/glass-22-ss-brush.jpg" }
+      { sno: "173", spec: "Anodized Matt (With Seal)", image: "assets/products/finishes/glass-22-anodized-matt.jpg?v=4" },
+      { sno: "174", spec: "Rose Gold (With Seal)", image: "assets/products/finishes/glass-22-rose-gold.jpg?v=4" },
+      { sno: "175", spec: "Black (With Seal)", image: "assets/products/finishes/glass-22-black.jpg?v=4" },
+      { sno: "176", spec: "Brush Gold (With Seal)", image: "assets/products/finishes/glass-22-brush-gold.jpg?v=4" },
+      { sno: "177", spec: "SS Brush (Without Seal)", image: "assets/products/finishes/glass-22-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1141,15 +1141,15 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "18",
-    image: "assets/products/22mm-handle-profile.jpg",
+    image: "assets/products/22mm-handle-profile.jpg?v=4",
     profileShape: "handle-22",
     summary: "Slim 22 mm glass shutter section with built-in vertical pull handle for modern wardrobes.",
     variants: [
-      { sno: "178", spec: "Anodized Matt (With Seal)", image: "assets/products/finishes/handle-22-anodized-matt.jpg" },
-      { sno: "179", spec: "Rose Gold (With Seal)", image: "assets/products/finishes/handle-22-rose-gold.jpg" },
-      { sno: "180", spec: "Black (With Seal)", image: "assets/products/finishes/handle-22-black.jpg" },
-      { sno: "181", spec: "Brush Gold (With Seal)", image: "assets/products/finishes/handle-22-brush-gold.jpg" },
-      { sno: "182", spec: "SS Brush (Without Seal)", image: "assets/products/finishes/handle-22-ss-brush.jpg" }
+      { sno: "178", spec: "Anodized Matt (With Seal)", image: "assets/products/finishes/handle-22-anodized-matt.jpg?v=4" },
+      { sno: "179", spec: "Rose Gold (With Seal)", image: "assets/products/finishes/handle-22-rose-gold.jpg?v=4" },
+      { sno: "180", spec: "Black (With Seal)", image: "assets/products/finishes/handle-22-black.jpg?v=4" },
+      { sno: "181", spec: "Brush Gold (With Seal)", image: "assets/products/finishes/handle-22-brush-gold.jpg?v=4" },
+      { sno: "182", spec: "SS Brush (Without Seal)", image: "assets/products/finishes/handle-22-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1158,14 +1158,14 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "18",
-    image: "assets/products/50mm-glass-profile.jpg",
+    image: "assets/products/50mm-glass-profile.jpg?v=4",
     profileShape: "glass-50",
     summary: "Bold 50 mm glass door aluminium frame designed for wide tall shutters and display units.",
     variants: [
-      { sno: "183", spec: "Anodized Matt (With Seal)", image: "assets/products/finishes/glass-50-anodized-matt.jpg" },
-      { sno: "184", spec: "Black (With Seal)", image: "assets/products/finishes/glass-50-black.jpg" },
-      { sno: "185", spec: "Rose Gold (With Seal)", image: "assets/products/finishes/glass-50-rose-gold.jpg" },
-      { sno: "186", spec: "SS Brush (Without Seal)", image: "assets/products/finishes/glass-50-ss-brush.jpg" }
+      { sno: "183", spec: "Anodized Matt (With Seal)", image: "assets/products/finishes/glass-50-anodized-matt.jpg?v=4" },
+      { sno: "184", spec: "Black (With Seal)", image: "assets/products/finishes/glass-50-black.jpg?v=4" },
+      { sno: "185", spec: "Rose Gold (With Seal)", image: "assets/products/finishes/glass-50-rose-gold.jpg?v=4" },
+      { sno: "186", spec: "SS Brush (Without Seal)", image: "assets/products/finishes/glass-50-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1174,14 +1174,14 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "19",
-    image: "assets/products/50mm-handle-profile.jpg",
+    image: "assets/products/50mm-handle-profile.jpg?v=4",
     profileShape: "handle-50",
     summary: "50 mm architectural frame profile featuring an integrated ergonomic edge handle.",
     variants: [
-      { sno: "187", spec: "Anodized Matt (With Seal)", image: "assets/products/finishes/handle-50-anodized-matt.jpg" },
-      { sno: "188", spec: "Black (With Seal)", image: "assets/products/finishes/handle-50-black.jpg" },
-      { sno: "189", spec: "Rose Gold (With Seal)", image: "assets/products/finishes/handle-50-rose-gold.jpg" },
-      { sno: "190", spec: "SS Brush (Without Seal)", image: "assets/products/finishes/handle-50-ss-brush.jpg" }
+      { sno: "187", spec: "Anodized Matt (With Seal)", image: "assets/products/finishes/handle-50-anodized-matt.jpg?v=4" },
+      { sno: "188", spec: "Black (With Seal)", image: "assets/products/finishes/handle-50-black.jpg?v=4" },
+      { sno: "189", spec: "Rose Gold (With Seal)", image: "assets/products/finishes/handle-50-rose-gold.jpg?v=4" },
+      { sno: "190", spec: "SS Brush (Without Seal)", image: "assets/products/finishes/handle-50-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1190,15 +1190,15 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "19",
-    image: "assets/products/j-gola.jpg",
+    image: "assets/products/j-gola.jpg?v=4",
     profileShape: "j-gola",
     summary: "Recessed J-shaped Gola channel profile creating crisp shadow-line handleless kitchen counters.",
     variants: [
-      { sno: "191", spec: "Anodized Matt", image: "assets/products/finishes/j-gola-anodized-matt.jpg" },
-      { sno: "192", spec: "Rose Gold", image: "assets/products/finishes/j-gola-rose-gold.jpg" },
-      { sno: "193", spec: "Black", image: "assets/products/finishes/j-gola-black.jpg" },
-      { sno: "194", spec: "SS Brush", image: "assets/products/finishes/j-gola-ss-brush.jpg" },
-      { sno: "195", spec: "Brush Gold", image: "assets/products/finishes/j-gola-brush-gold.jpg" }
+      { sno: "191", spec: "Anodized Matt", image: "assets/products/finishes/j-gola-anodized-matt.jpg?v=4" },
+      { sno: "192", spec: "Rose Gold", image: "assets/products/finishes/j-gola-rose-gold.jpg?v=4" },
+      { sno: "193", spec: "Black", image: "assets/products/finishes/j-gola-black.jpg?v=4" },
+      { sno: "194", spec: "SS Brush", image: "assets/products/finishes/j-gola-ss-brush.jpg?v=4" },
+      { sno: "195", spec: "Brush Gold", image: "assets/products/finishes/j-gola-brush-gold.jpg?v=4" }
     ]
   },
   {
@@ -1207,15 +1207,15 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "19",
-    image: "assets/products/c-gola.jpg",
+    image: "assets/products/c-gola.jpg?v=4",
     profileShape: "c-gola",
     summary: "Middle-drawer C-shaped Gola channel enabling effortless top-and-bottom handleless grip.",
     variants: [
-      { sno: "196", spec: "Anodized Matt", image: "assets/products/finishes/c-gola-anodized-matt.jpg" },
-      { sno: "197", spec: "Rose Gold", image: "assets/products/finishes/c-gola-rose-gold.jpg" },
-      { sno: "198", spec: "Black", image: "assets/products/finishes/c-gola-black.jpg" },
-      { sno: "199", spec: "SS Brush", image: "assets/products/finishes/c-gola-ss-brush.jpg" },
-      { sno: "200", spec: "Brush Gold", image: "assets/products/finishes/c-gola-brush-gold.jpg" }
+      { sno: "196", spec: "Anodized Matt", image: "assets/products/finishes/c-gola-anodized-matt.jpg?v=4" },
+      { sno: "197", spec: "Rose Gold", image: "assets/products/finishes/c-gola-rose-gold.jpg?v=4" },
+      { sno: "198", spec: "Black", image: "assets/products/finishes/c-gola-black.jpg?v=4" },
+      { sno: "199", spec: "SS Brush", image: "assets/products/finishes/c-gola-ss-brush.jpg?v=4" },
+      { sno: "200", spec: "Brush Gold", image: "assets/products/finishes/c-gola-brush-gold.jpg?v=4" }
     ]
   },
   {
@@ -1224,14 +1224,14 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "19",
-    image: "assets/products/top-gola-with-seal.jpg",
+    image: "assets/products/top-gola-with-seal.jpg?v=4",
     profileShape: "top-gola",
     summary: "Under-countertop Gola channel complete with seal edge for clean, drip-protected kitchens.",
     variants: [
-      { sno: "201", spec: "Anodized Matt", image: "assets/products/finishes/top-gola-anodized-matt.jpg" },
-      { sno: "202", spec: "Black", image: "assets/products/finishes/top-gola-black.jpg" },
-      { sno: "203", spec: "Rose Gold", image: "assets/products/finishes/top-gola-rose-gold.jpg" },
-      { sno: "204", spec: "SS Brush", image: "assets/products/finishes/top-gola-ss-brush.jpg" }
+      { sno: "201", spec: "Anodized Matt", image: "assets/products/finishes/top-gola-anodized-matt.jpg?v=4" },
+      { sno: "202", spec: "Black", image: "assets/products/finishes/top-gola-black.jpg?v=4" },
+      { sno: "203", spec: "Rose Gold", image: "assets/products/finishes/top-gola-rose-gold.jpg?v=4" },
+      { sno: "204", spec: "SS Brush", image: "assets/products/finishes/top-gola-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1240,14 +1240,14 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "20",
-    image: "assets/products/j-profile.jpg",
+    image: "assets/products/j-profile.jpg?v=4",
     profileShape: "j-profile",
     summary: "Minimalist J-curved aluminium edge pull mounted seamlessly onto kitchen and wardrobe shutters.",
     variants: [
-      { sno: "205", spec: "Anodized Matt", image: "assets/products/finishes/j-profile-anodized-matt.jpg" },
-      { sno: "206", spec: "Rose Gold", image: "assets/products/finishes/j-profile-rose-gold.jpg" },
-      { sno: "207", spec: "Black", image: "assets/products/finishes/j-profile-black.jpg" },
-      { sno: "208", spec: "SS Brush", image: "assets/products/finishes/j-profile-ss-brush.jpg" }
+      { sno: "205", spec: "Anodized Matt", image: "assets/products/finishes/j-profile-anodized-matt.jpg?v=4" },
+      { sno: "206", spec: "Rose Gold", image: "assets/products/finishes/j-profile-rose-gold.jpg?v=4" },
+      { sno: "207", spec: "Black", image: "assets/products/finishes/j-profile-black.jpg?v=4" },
+      { sno: "208", spec: "SS Brush", image: "assets/products/finishes/j-profile-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1256,15 +1256,15 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "20",
-    image: "assets/products/inlay-6mm.jpg",
+    image: "assets/products/inlay-6mm.jpg?v=4",
     profileShape: "inlay",
     summary: "Slim 6 mm push-fit decorative metal inlay strip for doors, wall panels, and wardrobes.",
     variants: [
-      { sno: "209", spec: "Glossy", image: "assets/products/finishes/inlay-6-glossy.jpg" },
-      { sno: "210", spec: "Golden Glossy", image: "assets/products/finishes/inlay-6-golden-glossy.jpg" },
-      { sno: "211", spec: "Rose Gold", image: "assets/products/finishes/inlay-6-rose-gold.jpg" },
-      { sno: "212", spec: "Black", image: "assets/products/finishes/inlay-6-black.jpg" },
-      { sno: "213", spec: "SS Brush", image: "assets/products/finishes/inlay-6-ss-brush.jpg" }
+      { sno: "209", spec: "Glossy", image: "assets/products/finishes/inlay-6-glossy.jpg?v=4" },
+      { sno: "210", spec: "Golden Glossy", image: "assets/products/finishes/inlay-6-golden-glossy.jpg?v=4" },
+      { sno: "211", spec: "Rose Gold", image: "assets/products/finishes/inlay-6-rose-gold.jpg?v=4" },
+      { sno: "212", spec: "Black", image: "assets/products/finishes/inlay-6-black.jpg?v=4" },
+      { sno: "213", spec: "SS Brush", image: "assets/products/finishes/inlay-6-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1273,15 +1273,15 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "20",
-    image: "assets/products/inlay-8mm.jpg",
+    image: "assets/products/inlay-8mm.jpg?v=4",
     profileShape: "inlay",
     summary: "8 mm architectural metallic inlay strip adding crisp accent lines across modern interiors.",
     variants: [
-      { sno: "214", spec: "Glossy", image: "assets/products/finishes/inlay-8-glossy.jpg" },
-      { sno: "215", spec: "Golden Glossy", image: "assets/products/finishes/inlay-8-golden-glossy.jpg" },
-      { sno: "216", spec: "Rose Gold", image: "assets/products/finishes/inlay-8-rose-gold.jpg" },
-      { sno: "217", spec: "Black", image: "assets/products/finishes/inlay-8-black.jpg" },
-      { sno: "218", spec: "SS Brush", image: "assets/products/finishes/inlay-8-ss-brush.jpg" }
+      { sno: "214", spec: "Glossy", image: "assets/products/finishes/inlay-8-glossy.jpg?v=4" },
+      { sno: "215", spec: "Golden Glossy", image: "assets/products/finishes/inlay-8-golden-glossy.jpg?v=4" },
+      { sno: "216", spec: "Rose Gold", image: "assets/products/finishes/inlay-8-rose-gold.jpg?v=4" },
+      { sno: "217", spec: "Black", image: "assets/products/finishes/inlay-8-black.jpg?v=4" },
+      { sno: "218", spec: "SS Brush", image: "assets/products/finishes/inlay-8-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1290,15 +1290,15 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "20",
-    image: "assets/products/inlay-12mm.jpg",
+    image: "assets/products/inlay-12mm.jpg?v=4",
     profileShape: "inlay",
     summary: "12 mm metallic T-inlay accent strip suited for feature walls, shutters, and cabinetry.",
     variants: [
-      { sno: "219", spec: "Glossy", image: "assets/products/finishes/inlay-12-glossy.jpg" },
-      { sno: "220", spec: "Golden Glossy", image: "assets/products/finishes/inlay-12-golden-glossy.jpg" },
-      { sno: "221", spec: "Rose Gold", image: "assets/products/finishes/inlay-12-rose-gold.jpg" },
-      { sno: "222", spec: "Black", image: "assets/products/finishes/inlay-12-black.jpg" },
-      { sno: "223", spec: "SS Brush", image: "assets/products/finishes/inlay-12-ss-brush.jpg" }
+      { sno: "219", spec: "Glossy", image: "assets/products/finishes/inlay-12-glossy.jpg?v=4" },
+      { sno: "220", spec: "Golden Glossy", image: "assets/products/finishes/inlay-12-golden-glossy.jpg?v=4" },
+      { sno: "221", spec: "Rose Gold", image: "assets/products/finishes/inlay-12-rose-gold.jpg?v=4" },
+      { sno: "222", spec: "Black", image: "assets/products/finishes/inlay-12-black.jpg?v=4" },
+      { sno: "223", spec: "SS Brush", image: "assets/products/finishes/inlay-12-ss-brush.jpg?v=4" }
     ]
   },
   {
@@ -1307,13 +1307,13 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "21",
-    image: "assets/products/inlay-22mm.jpg",
+    image: "assets/products/inlay-22mm.jpg?v=4",
     profileShape: "inlay",
     summary: "Wide 22 mm metallic accent inlay strip crafted for bold architectural paneling.",
     variants: [
-      { sno: "224", spec: "Glossy", image: "assets/products/finishes/inlay-22-glossy.jpg" },
-      { sno: "225", spec: "Golden Glossy", image: "assets/products/finishes/inlay-22-golden-glossy.jpg" },
-      { sno: "226", spec: "Rose Gold", image: "assets/products/finishes/inlay-22-rose-gold.jpg" }
+      { sno: "224", spec: "Glossy", image: "assets/products/finishes/inlay-22-glossy.jpg?v=4" },
+      { sno: "225", spec: "Golden Glossy", image: "assets/products/finishes/inlay-22-golden-glossy.jpg?v=4" },
+      { sno: "226", spec: "Rose Gold", image: "assets/products/finishes/inlay-22-rose-gold.jpg?v=4" }
     ]
   },
   {
@@ -1322,10 +1322,10 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "21",
-    image: "assets/products/sink-profile.jpg",
+    image: "assets/products/sink-profile.jpg?v=4",
     profileShape: "sink",
     summary: "Moisture-resistant anodized matt aluminium edging profile protecting sink cabinet fronts.",
-    variants: [{ sno: "227", spec: "Anodized Matt", image: "assets/products/finishes/sink-anodized-matt.jpg" }]
+    variants: [{ sno: "227", spec: "Anodized Matt", image: "assets/products/finishes/sink-anodized-matt.jpg?v=4" }]
   },
   {
     id: "sink-profile-bracket",
@@ -1661,13 +1661,13 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "EXT",
-    image: "assets/products/f-profile-handle.jpg",
+    image: "assets/products/f-profile-handle.jpg?v=4",
     profileShape: "g-profile",
     summary: "Minimalist F-section edge handle profile machined for flush shutter edges.",
     variants: [
-      { sno: "295", spec: "Rose Gold", image: "assets/products/finishes/f-handle-rose-gold.jpg" },
-      { sno: "296", spec: "Black", image: "assets/products/finishes/f-handle-black.jpg" },
-      { sno: "297", spec: "Brush Gold", image: "assets/products/finishes/f-handle-brush-gold.jpg" }
+      { sno: "295", spec: "Rose Gold", image: "assets/products/finishes/f-handle-rose-gold.jpg?v=4" },
+      { sno: "296", spec: "Black", image: "assets/products/finishes/f-handle-black.jpg?v=4" },
+      { sno: "297", spec: "Brush Gold", image: "assets/products/finishes/f-handle-brush-gold.jpg?v=4" }
     ]
   },
   {
@@ -1676,14 +1676,14 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "EXT",
-    image: "assets/products/g-profile-40mm-heavy.jpg",
+    image: "assets/products/g-profile-40mm-heavy.jpg?v=4",
     profileShape: "g-profile",
     summary: "Deep-grip 40 mm heavy-gauge G profile handle series paired with matching finished end caps.",
     variants: [
-      { sno: "298", spec: "40 mm Heavy — Rose Gold", image: "assets/products/finishes/g-40mm-heavy-rose-gold.jpg" },
-      { sno: "299", spec: "40 mm Heavy — Black", image: "assets/products/finishes/g-40mm-heavy-black.jpg" },
-      { sno: "300", spec: "40 mm Heavy — Brush Gold", image: "assets/products/finishes/g-40mm-heavy-brush-gold.jpg" },
-      { sno: "301", spec: "G Profile End Caps — Rose Gold / Black", image: "assets/products/finishes/g-40mm-heavy-rose-gold.jpg" }
+      { sno: "298", spec: "40 mm Heavy — Rose Gold", image: "assets/products/finishes/g-40mm-heavy-rose-gold.jpg?v=4" },
+      { sno: "299", spec: "40 mm Heavy — Black", image: "assets/products/finishes/g-40mm-heavy-black.jpg?v=4" },
+      { sno: "300", spec: "40 mm Heavy — Brush Gold", image: "assets/products/finishes/g-40mm-heavy-brush-gold.jpg?v=4" },
+      { sno: "301", spec: "G Profile End Caps — Rose Gold / Black", image: "assets/products/finishes/g-40mm-end-caps.jpg?v=4" }
     ]
   },
   {
@@ -1692,16 +1692,16 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "EXT",
-    image: "assets/products/full-height-handle-glass.jpg",
+    image: "assets/products/full-height-handle-glass.jpg?v=4",
     profileShape: "handle-45",
     summary: "Floor-to-ceiling 3000 mm integrated vertical pull profile designed for tall glass wardrobe shutters.",
     variants: [
-      { sno: "302", spec: "Left — Rose Gold (3000 mm)", image: "assets/products/finishes/handle-45-rose-gold.jpg" },
-      { sno: "303", spec: "Right — Rose Gold (3000 mm)", image: "assets/products/finishes/handle-45-rose-gold.jpg" },
-      { sno: "304", spec: "Left — Black (3000 mm)", image: "assets/products/finishes/handle-45-black.jpg" },
-      { sno: "305", spec: "Right — Black (3000 mm)", image: "assets/products/finishes/handle-45-black.jpg" },
-      { sno: "306", spec: "Left — Brush Gold (3000 mm)", image: "assets/products/finishes/handle-45-brush-gold.jpg" },
-      { sno: "307", spec: "Right — Brush Gold (3000 mm)", image: "assets/products/finishes/handle-45-brush-gold.jpg" }
+      { sno: "302", spec: "Left — Rose Gold (3000 mm)", image: "assets/products/finishes/full-height-glass-left-rose-gold.jpg?v=4" },
+      { sno: "303", spec: "Right — Rose Gold (3000 mm)", image: "assets/products/finishes/full-height-glass-right-rose-gold.jpg?v=4" },
+      { sno: "304", spec: "Left — Black (3000 mm)", image: "assets/products/finishes/full-height-glass-left-black.jpg?v=4" },
+      { sno: "305", spec: "Right — Black (3000 mm)", image: "assets/products/finishes/full-height-glass-right-black.jpg?v=4" },
+      { sno: "306", spec: "Left — Brush Gold (3000 mm)", image: "assets/products/finishes/full-height-glass-left-brush-gold.jpg?v=4" },
+      { sno: "307", spec: "Right — Brush Gold (3000 mm)", image: "assets/products/finishes/full-height-glass-right-brush-gold.jpg?v=4" }
     ]
   },
   {
@@ -1710,16 +1710,16 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "EXT",
-    image: "assets/products/full-height-handle-wooden.jpg",
+    image: "assets/products/full-height-handle-wooden.jpg?v=4",
     profileShape: "handle-22",
     summary: "Tall 2700 mm vertical edge handle extruded for full-height laminated and veneer wardrobe shutters.",
     variants: [
-      { sno: "308", spec: "Left — Rose Gold (2700 mm)", image: "assets/products/finishes/handle-22-rose-gold.jpg" },
-      { sno: "309", spec: "Right — Rose Gold (2700 mm)", image: "assets/products/finishes/handle-22-rose-gold.jpg" },
-      { sno: "310", spec: "Left — Black (2700 mm)", image: "assets/products/finishes/handle-22-black.jpg" },
-      { sno: "311", spec: "Right — Black (2700 mm)", image: "assets/products/finishes/handle-22-black.jpg" },
-      { sno: "312", spec: "Left — Brush Gold (2700 mm)", image: "assets/products/finishes/handle-22-brush-gold.jpg" },
-      { sno: "313", spec: "Right — Brush Gold (2700 mm)", image: "assets/products/finishes/handle-22-brush-gold.jpg" }
+      { sno: "308", spec: "Left — Rose Gold (2700 mm)", image: "assets/products/finishes/full-height-wood-left-rose-gold.jpg?v=4" },
+      { sno: "309", spec: "Right — Rose Gold (2700 mm)", image: "assets/products/finishes/full-height-wood-right-rose-gold.jpg?v=4" },
+      { sno: "310", spec: "Left — Black (2700 mm)", image: "assets/products/finishes/full-height-wood-left-black.jpg?v=4" },
+      { sno: "311", spec: "Right — Black (2700 mm)", image: "assets/products/finishes/full-height-wood-right-black.jpg?v=4" },
+      { sno: "312", spec: "Left — Brush Gold (2700 mm)", image: "assets/products/finishes/full-height-wood-left-brush-gold.jpg?v=4" },
+      { sno: "313", spec: "Right — Brush Gold (2700 mm)", image: "assets/products/finishes/full-height-wood-right-brush-gold.jpg?v=4" }
     ]
   },
   {
@@ -1728,15 +1728,15 @@ window.WELKIN_PRODUCTS = [
     category: "profiles",
     section: "Profiles",
     page: "EXT",
-    image: "assets/products/led-profile-wardrobe-pipe.jpg",
+    image: "assets/products/led-profile-wardrobe-pipe.jpg?v=4",
     profileShape: "inlay",
     summary: "Architectural recessed aluminium LED lighting channels and 3 m wardrobe hanging pipes with brackets.",
     variants: [
-      { sno: "314", spec: "LED Profile 2 m — Anodized Matt", image: "assets/products/finishes/led-anodized-matt.jpg" },
-      { sno: "315", spec: "LED Profile 2 m — Black", image: "assets/products/finishes/led-black.jpg" },
-      { sno: "316", spec: "Wardrobe Pipe 3 m — Black", image: "assets/products/finishes/led-black.jpg" },
-      { sno: "317", spec: "Wardrobe Pipe 3 m — Brush Gold", image: "assets/products/finishes/led-brush-gold.jpg" },
-      { sno: "318", spec: "Fish Connector (45 / 50 mm Frame)" }
+      { sno: "314", spec: "LED Profile 2 m — Anodized Matt", image: "assets/products/finishes/led-anodized-matt.jpg?v=4" },
+      { sno: "315", spec: "LED Profile 2 m — Black", image: "assets/products/finishes/led-black.jpg?v=4" },
+      { sno: "316", spec: "Wardrobe Pipe 3 m — Black", image: "assets/products/finishes/wardrobe-pipe-black.jpg?v=4" },
+      { sno: "317", spec: "Wardrobe Pipe 3 m — Brush Gold", image: "assets/products/finishes/wardrobe-pipe-brush-gold.jpg?v=4" },
+      { sno: "318", spec: "Fish Connector (45 / 50 mm Frame)", image: "assets/products/finishes/fish-connector-45-50.jpg?v=4" }
     ]
   },
 
