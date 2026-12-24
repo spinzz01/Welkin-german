@@ -419,16 +419,11 @@
     const featuredProducts = POPULAR_IDS.map((id) => PRODUCTS.find((p) => p.id === id)).filter(Boolean);
     picksTrack.innerHTML = featuredProducts
       .map((p) => {
-        const diagram = p.profileShape && PROFILE_SVGS[p.profileShape];
         const firstSku = p.variants[0];
         return `
           <article class="pick-card">
-            <div class="pick-media ${diagram ? "pick-media-svg" : ""}" data-qv="${p.id}" role="button" tabindex="0" aria-label="View details for ${esc(p.name)}">
-              ${
-                diagram
-                  ? `<svg class="profile-diagram-sm" viewBox="0 0 112 80" aria-hidden="true">${diagram}</svg>`
-                  : `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" />`
-              }
+            <div class="pick-media" data-qv="${p.id}" role="button" tabindex="0" aria-label="View details for ${esc(p.name)}">
+              <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" />
               <span class="sno-badge">${getSnoRange(p.variants)}</span>
             </div>
             <div class="pick-body">
@@ -550,7 +545,6 @@
 
       productListEl.innerHTML = filteredFamilies
         .map((p) => {
-          const diagram = p.profileShape && PROFILE_SVGS[p.profileShape];
           const firstVar = p.variants[0];
           const waFamilyMsg = `Hello ${BRAND_NAME}, please share details and availability for ${p.name} (${getSnoRange(p.variants)}).`;
           const visibleVariants =
@@ -561,12 +555,8 @@
 
           return `
             <article class="product-item" id="prod-${esc(p.id)}">
-              <div class="item-media ${diagram ? "item-media-profile" : ""}" data-qv="${esc(p.id)}" role="button" tabindex="0" aria-label="Open details for ${esc(p.name)}">
-                ${
-                  diagram
-                    ? `<svg class="profile-diagram" viewBox="0 0 112 80" aria-hidden="true">${diagram}</svg>`
-                    : `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" />`
-                }
+              <div class="item-media" data-qv="${esc(p.id)}" role="button" tabindex="0" aria-label="Open details for ${esc(p.name)}">
+                <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" />
                 <span class="zoom-hint" aria-hidden="true">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
                 </span>
@@ -595,7 +585,7 @@
                         .map((v) => {
                           const waSku = `Hello ${BRAND_NAME}, please share details and availability for ${p.name} — ${v.spec} (S. No. ${v.sno}).`;
                           return `
-                            <tr>
+                            <tr data-qv="${esc(p.id)}" data-qv-sno="${esc(v.sno)}" title="Click to preview ${esc(p.name)} — ${esc(v.spec)}">
                               <td>#${esc(v.sno)}</td>
                               <td><span class="spec-cell">${swatchDotHtml(v.spec)}${esc(v.spec)}</span></td>
                               <td>
@@ -631,17 +621,12 @@
           const selectedIdx = selectedVariantByProduct.get(p.id) || 0;
           const activeVariant = p.variants[selectedIdx] || p.variants[0];
           const waText = `Hello ${BRAND_NAME}, please share details and availability for ${p.name} — ${activeVariant.spec} (S. No. ${activeVariant.sno}).`;
-          const diagram = p.profileShape && PROFILE_SVGS[p.profileShape];
           const cardImg = (activeVariant && activeVariant.image) || p.image;
 
           return `
             <article class="product-card">
-              <div class="card-media ${diagram ? "card-media-profile" : ""}" data-qv="${esc(p.id)}" role="button" tabindex="0" aria-label="View details for ${esc(p.name)}">
-                ${
-                  diagram
-                    ? `<svg class="profile-diagram-sm" viewBox="0 0 112 80" aria-hidden="true">${diagram}</svg>`
-                    : `<img src="${esc(cardImg)}" alt="${esc(p.name)}" loading="lazy" />`
-                }
+              <div class="card-media" data-qv="${esc(p.id)}" data-qv-sno="${esc(activeVariant.sno)}" role="button" tabindex="0" aria-label="View details for ${esc(p.name)}">
+                <img src="${esc(cardImg)}" alt="${esc(p.name)} — ${esc(activeVariant.spec)}" loading="lazy" />
                 <span class="sno-badge">${getSnoRange(p.variants)}</span>
                 <span class="page-badge">P. ${esc(p.page)}</span>
               </div>
@@ -775,23 +760,31 @@
   const qvContent = document.getElementById("qvContent");
   let lastFocusBeforeModal = null;
 
-  const openQuickView = (productId) => {
+  const openQuickView = (productId, selectedSno = null) => {
     const p = PRODUCTS.find((item) => item.id === productId);
     if (!p || !qvModal || !qvContent) return;
     lastFocusBeforeModal = document.activeElement;
-    const diagram = p.profileShape && PROFILE_SVGS[p.profileShape];
-    const qvIdx = selectedVariantByProduct.get(p.id) || 0;
-    const qvImg = (p.variants[qvIdx] && p.variants[qvIdx].image) || p.image;
-    const waText = `Hello ${BRAND_NAME}, please share complete details and availability for ${p.name} (${getSnoRange(p.variants)}).`;
+    let qvIdx = selectedVariantByProduct.get(p.id) || 0;
+    if (selectedSno) {
+      const foundIdx = p.variants.findIndex((v) => v.sno === String(selectedSno));
+      if (foundIdx >= 0) {
+        qvIdx = foundIdx;
+        selectedVariantByProduct.set(p.id, foundIdx);
+      }
+    }
+    const activeVar = p.variants[qvIdx] || p.variants[0];
+    const qvImg = (activeVar && activeVar.image) || p.image;
+    const waText = `Hello ${BRAND_NAME}, please share complete details and availability for ${p.name} — ${activeVar.spec} (S. No. ${activeVar.sno}).`;
 
     qvContent.innerHTML = `
       <div class="qv-grid">
-        <div class="qv-media ${diagram ? "qv-media-profile" : ""}">
-          ${
-            diagram
-              ? `<svg class="profile-diagram" viewBox="0 0 112 80" aria-hidden="true">${diagram}</svg>`
-              : `<img src="${esc(qvImg)}" alt="${esc(p.name)}" />`
-          }
+        <div class="qv-media-col">
+          <div class="qv-media">
+            <img id="qvImg" src="${esc(qvImg)}" alt="${esc(p.name)} — ${esc(activeVar.spec)}" />
+          </div>
+          <div class="qv-caption" id="qvCaption">
+            <strong>${esc(p.name)}</strong> &mdash; ${esc(activeVar.spec)} &middot; S. No. #${esc(activeVar.sno)}
+          </div>
         </div>
         <div class="qv-info">
           <div class="item-tags">
@@ -813,8 +806,8 @@
               <tbody>
                 ${p.variants
                   .map(
-                    (v) => `
-                      <tr>
+                    (v, idx) => `
+                      <tr data-qv-pick="${idx}" class="${idx === qvIdx ? "is-active" : ""}" title="Show image for ${esc(v.spec)}">
                         <td>#${esc(v.sno)}</td>
                         <td><span class="spec-cell">${swatchDotHtml(v.spec)}${esc(v.spec)}</span></td>
                         <td>
@@ -830,12 +823,38 @@
             </table>
           </div>
           <div class="btn-row">
-            <a class="btn btn-wa" href="${makeWaUrl(waText)}" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+            <a class="btn btn-wa" id="qvWaBtn" href="${makeWaUrl(waText)}" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
             <button class="btn btn-outline-primary" type="button" id="qvAddAllBtn">Add All Variants</button>
           </div>
         </div>
       </div>
     `;
+
+    qvContent.querySelectorAll("[data-qv-pick]").forEach((row) => {
+      row.addEventListener("click", (ev) => {
+        if (ev.target.closest("button, a")) return;
+        const idx = Number(row.dataset.qvPick);
+        const v = p.variants[idx];
+        if (!v) return;
+        selectedVariantByProduct.set(p.id, idx);
+        qvContent.querySelectorAll("[data-qv-pick]").forEach((r) => r.classList.remove("is-active"));
+        row.classList.add("is-active");
+        const imgEl = document.getElementById("qvImg");
+        if (imgEl) {
+          imgEl.src = v.image || p.image;
+          imgEl.alt = `${p.name} — ${v.spec}`;
+        }
+        const capEl = document.getElementById("qvCaption");
+        if (capEl) {
+          capEl.innerHTML = `<strong>${esc(p.name)}</strong> &mdash; ${esc(v.spec)} &middot; S. No. #${esc(v.sno)}`;
+        }
+        const waBtn = document.getElementById("qvWaBtn");
+        if (waBtn) {
+          waBtn.href = makeWaUrl(`Hello ${BRAND_NAME}, please share complete details and availability for ${p.name} — ${v.spec} (S. No. ${v.sno}).`);
+        }
+        if (activeView === "grid") renderCatalogue();
+      });
+    });
 
     document.getElementById("qvAddAllBtn")?.addEventListener("click", () => {
       let added = 0;
@@ -1112,8 +1131,8 @@
     }
 
     const qvTrigger = e.target.closest("[data-qv]");
-    if (qvTrigger) {
-      openQuickView(qvTrigger.dataset.qv);
+    if (qvTrigger && !(qvTrigger.tagName === "TR" && e.target.closest("a, button"))) {
+      openQuickView(qvTrigger.dataset.qv, qvTrigger.dataset.qvSno || null);
       return;
     }
 

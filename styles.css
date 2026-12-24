@@ -2901,6 +2901,12 @@ body.home .site-header.is-transparent .main-nav > ul > li > a {
   align-items: start;
 }
 
+.qv-media-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
 .qv-media {
   border-radius: var(--radius-md);
   overflow: hidden;
@@ -2914,6 +2920,36 @@ body.home .site-header.is-transparent .main-nav > ul > li > a {
   height: 100%;
   object-fit: contain;
   padding: 12px;
+}
+
+.qv-caption {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+
+.qv-caption strong {
+  color: var(--navy-900);
+}
+
+.variant-table tbody tr[data-qv-pick],
+.variant-table tbody tr[data-qv] {
+  cursor: pointer;
+  transition: background-color 0.16s var(--ease);
+}
+
+.variant-table tbody tr[data-qv-pick]:hover,
+.variant-table tbody tr[data-qv]:hover {
+  background: rgba(196, 154, 70, 0.08);
+}
+
+.variant-table tbody tr.is-active {
+  background: rgba(196, 154, 70, 0.15);
+  box-shadow: inset 3px 0 0 var(--gold-500);
 }
 
 .qv-media-profile {
