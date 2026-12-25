@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://wellkingerman.com/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://wellkingerman.com/assets/hero-kitchen.jpg</image:loc>
+      <image:title>Wellkin German Modular Kitchen Hardware Showcase</image:title>
+      <image:caption>Architectural modular kitchen outfitted with Wellkin German hardware and handle-less profiles</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://wellkingerman.com/assets/corner-pantry.jpg</image:loc>
+      <image:title>Wellkin German Pantry and Tall Units</image:title>
+      <image:caption>Pull-out tall pantry unit and kitchen corner storage solutions</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://wellkingerman.com/assets/drawer-system.jpg</image:loc>
+      <image:title>Wellkin German Drawer Systems and Channels</image:title>
+      <image:caption>Double-wall dark grey drawer box with wooden cutlery organizer and under-mount channel</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://wellkingerman.com/assets/hinges-handles.jpg</image:loc>
+      <image:title>Wellkin German Hinges, Lift-Ups and Architectural Hardware</image:title>
+      <image:caption>Precision concealed cabinet hinges, matte black and brushed bronze hardware</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://wellkingerman.com/assets/wardrobe-accessories.jpg</image:loc>
+      <image:title>Wellkin German Wardrobe Accessories</image:title>
+      <image:caption>Luxury wardrobe interior fitted with jewellery trays, trouser rack, rattan basket, and shoe pull-out</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://wellkingerman.com/assets/aluminium-profiles.jpg</image:loc>
+      <image:title>Wellkin German Architectural Aluminium Profiles</image:title>
+      <image:caption>Extruded aluminium G, J, C Gola, glass frame, and handle profiles in eight finishes</image:caption>
+    </image:image>
+  </url>
+</urlset>
